@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VEGF 결합 단일 도메인 항체 설계 · CUBE 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="home" href="index.html"><span class="brand">CUBE 2027</span></a>
+  <p>Curieus Biosimulation Exercise</p>
+</header>
+<div class="card" id="p06">
+<div class="hd"><span class="id">06</span><h3 class="ttl">VEGF 결합 단일 도메인 항체 설계</h3><span class="tag">챌린지 리그</span></div>
+<h4 class="sec">1. 문제 배경</h4>
+<div class="box"><ul>
+<li>VEGF는 새 혈관을 만들도록 지시하는 성장인자입니다. 눈 안에서 이 신호가 과하면 망막 아래에 비정상 혈관이 자라 삼출물이 새어 나오고 시력이 떨어집니다. 습성 황반변성과 당뇨병성 황반부종이 그런 질환이고, 치료는 VEGF를 붙잡는 약을 <strong>눈 안에 직접 주사</strong>하는 방식입니다.</li>
+<li>이 분야는 분자를 작게 만드는 쪽으로 움직여 왔습니다. 전체 항체인 베바시주맙에서 Fab 조각인 라니비주맙으로, 다시 <strong>브롤루시주맙</strong>에 이르러 약 26 kDa의 단일 사슬 조각(scFv)이 되었습니다. 브롤루시주맙은 2019년 습성 황반변성, 2022년 당뇨병성 황반부종에 허가되었습니다. 작게 만드는 이유는 분명합니다. 유리체에 넣을 수 있는 부피가 정해져 있으므로 분자가 작을수록 같은 부피에 더 많은 몰수를 넣을 수 있습니다. 브롤루시주맙 6 mg은 애플리버셉트 2 mg의 약 11배, 라니비주맙 0.5 mg의 약 22배 몰수에 해당합니다.</li>
+<li>더 작게 갈 수 있는지가 다음 질문입니다. 낙타과 중쇄 항체의 가변영역인 <strong>VHH</strong>는 약 15 kDa으로 scFv의 절반이고, 사슬이 하나라 접힘이 단순하며 대장균에서 생산할 수 있습니다.</li>
+<li>기존 항체의 결합을 단일 도메인으로 옮기는 일이 늘 가능하지는 않습니다. 일반 항체는 VH와 VL이 함께 항원을 잡기 때문에, 경쇄를 떼면 결합면의 일부가 사라지는 경우가 많습니다. 다만 <strong>항 VEGF 항체는 중쇄에 크게 치우쳐 있습니다.</strong> 1BJ1 구조에서 항원과 4.5 Å 안으로 닿는 접촉을 세어 보면 중쇄가 대부분을 차지하고 경쇄는 가장자리 몇 잔기에 그칩니다.</li>
+<li>VH를 단독으로 두면 다른 문제가 생깁니다. VL이 덮고 있던 면이 노출되는데 이 면은 소수성이라 분자끼리 달라붙어 <strong>응집</strong>하고 발현량과 용해도가 떨어집니다. VHH는 같은 자리에 친수성 잔기를 두어 혼자서도 안정하며, 차이가 나는 위치는 FR2의 네 곳으로 <strong>Kabat 번호 37·44·45·47</strong>입니다. 이 자리를 바꾸는 접근을 <strong>카멜화</strong>라고 하고, Davies와 Riechmann이 사람 VH에 <strong>G44E·L45R·W47G</strong>를 넣은 것이 시작입니다. 네 자리 중 세 자리만 바꾼 부분 카멜화에서 백본이 변형되고 항원 결합이 사라진 보고도 있습니다.</li>
+<li>한 가지 더 조심할 점이 있습니다. 경쇄가 항원에 닿지 않더라도 VH–VL 계면을 통해 <strong>CDRH3의 배좌를 붙들고 있는 경우</strong>가 보고되어 있습니다. 접촉이 없다고 해서 없어도 되는 것은 아니며, 경쇄가 간접적으로 하던 일을 무엇으로 대신할지가 설계의 핵심이 됩니다.</li>
+<li>본 과제에서는 <strong>1BJ1 구조(VEGF–인간화 항 VEGF Fab 복합체)</strong>를 출발점으로, VEGF 결합을 유지하는 단일 도메인을 설계하고자 합니다.</li>
+</ul></div>
+<figure class="mol"><div class="mol-view" data-pdb="1BJ1"><p class="mol-note">1BJ1 구조를 불러오는 중</p></div><figcaption>VEGF와 인간화 중화항체 Fab의 복합체, 2.4 Å. 중쇄가 결합면의 대부분을 차지하고 경쇄는 가장자리에만 닿습니다. <a href="https://www.rcsb.org/structure/1BJ1" target="_blank" rel="noopener">RCSB 1BJ1</a></figcaption></figure>
+<h4 class="sec">2. 과제 내용</h4>
+<div class="box"><ul>
+<li><strong>1BJ1</strong>에서 VEGF와 접촉하는 잔기를 중쇄와 경쇄로 나누어 정량하고, 경쇄가 차지하는 몫을 수치로 제시하세요.</li>
+<li>경쇄가 항원에 닿지 않으면서 중쇄 배좌에 관여하는 부분이 있는지 확인하세요. VH–VL 계면에서 CDRH3를 붙드는 접촉을 찾으세요.</li>
+<li>VL을 제거했을 때 노출되는 면의 잔기를 특정하고, 안정성을 높이는 치환을 넣으세요. 카멜화와 중쇄 CDR의 VHH 스캐폴드 이식, 두 전략을 모두 설계해 비교하세요.</li>
+<li>설계 전후의 VEGF 결합과 단독 안정성을 같은 방법으로 측정하세요. CDRH3 배좌가 유지되는지 함께 확인하세요.</li>
+<li>결합 손실이 생겼다면 그 크기를 제시하고, 유리체 내 주사용 분자로 쓰기에 견딜 수준인지 판단하세요. 분자량이 줄어 같은 부피에 더 많은 몰수를 넣을 수 있다는 점을 함께 고려하세요.</li>
+</ul></div>
+<h4 class="sec">3. 핵심 분석 과제</h4>
+<ul><li>1BJ1 기반 VEGF 계면의 사슬별 기여도 분리</li></ul>
+<div class="box"><ul>
+<li>중쇄 접촉 잔기와 경쇄 접촉 잔기 목록 작성</li>
+<li>경쇄 기여도를 접촉 잔기 수와 매몰 면적으로 정량</li>
+<li>VH–VL 계면에서 CDRH3 배좌를 지지하는 접촉 특정</li>
+<li>VL 제거 시 노출되는 면의 잔기 목록 작성</li>
+<li>전략 A — VH 카멜화 설계</li>
+<li>전략 B — 중쇄 CDR의 VHH 스캐폴드 이식 설계</li>
+<li>두 전략의 단독 구조 예측과 CDRH3 배좌 비교</li>
+<li>설계 전후 VEGF 결합 비교</li>
+<li>단독 도메인의 용해도·응집 경향 평가</li>
+<li>결합 손실과 분자량 감소의 득실 판단</li>
+</ul></div>
+<h4 class="sec">4. 참고 데이터셋</h4>
+<div class="box"><ul>
+<li><strong>PDB 1BJ1</strong> : VEGF–인간화 중화항체 Fab 복합체, 2.4 Å</li>
+<li><strong>PDB 1CZ8</strong> : 같은 계열의 친화도 성숙 항체–VEGF 복합체, 2.4 Å. 결합 개선의 참고점</li>
+<li><strong>PDB 1VHP</strong> : 카멜화된 사람 VH 단독 도메인 NMR 구조. 옛 VL 접촉면이 재배열된 모습</li>
+<li><strong>VHH 특징 잔기</strong> : FR2의 네 자리, Kabat 37 · 44 · 45 · 47</li>
+<li><strong>참고 분자</strong> : 브롤루시주맙 약 26 kDa scFv, 라니비주맙 약 48 kDa Fab, 베바시주맙 전체 IgG</li>
+</ul></div>
+<p class="refs">VEGF는 이량체이고 1BJ1에는 Fab 두 분자가 들어 있습니다. 어느 쪽 쌍을 기준으로 계산했는지 기재하세요.</p>
+<h4 class="sec">5. 추천 Biosimulation 도구</h4>
+<div class="tablewrap"><table><thead><tr><th class="nw">작업</th><th>모델</th></tr></thead><tbody>
+<tr><td class="nw">항체 단독 구조 예측</td><td><code>abodybuilder3</code> · <code>nbforge</code></td></tr>
+<tr><td class="nw">항체-항원 코폴딩</td><td><code>boltz</code> · <code>chai</code> · <code>protenix</code></td></tr>
+<tr><td class="nw">항체 서열 설계</td><td><code>antifold</code> · <code>tideab</code> · <code>rfantibody</code> · <code>germinal</code> · <code>opengerminal</code></td></tr>
+<tr><td class="nw">사람화·서열 비교</td><td><code>biophi</code> · <code>humatch</code> · <code>anthroab</code></td></tr>
+<tr><td class="nw">안정성 예측</td><td><code>thermompnn</code> · <code>temstapro</code> · <code>foldx</code></td></tr>
+<tr><td class="nw">developability 평가</td><td><code>abdev</code> · <code>tap</code></td></tr>
+<tr><td class="nw">용해도·응집·점도</td><td><code>netsolp</code> · <code>salsa</code> · <code>deepviscosity</code></td></tr>
+<tr><td class="nw">결합 자유에너지 변화</td><td><code>binding-ddg</code> · <code>gearbind</code></td></tr>
+<tr><td class="nw">계면 평가</td><td><code>prodigy</code> · <code>dsmbind</code> · <code>plip</code></td></tr>
+<tr><td class="nw">표면 노출 계산</td><td><code>designability</code> · <code>parasurf</code></td></tr>
+<tr><td class="nw">면역원성 예측</td><td><code>immuscope</code> · <code>tlimmuno2</code> · <code>mhcflurry</code></td></tr>
+<tr><td class="nw">발현</td><td><code>expression_rescue</code></td></tr>
+</tbody></table></div>
+<p class="refs">어느 모델을 쓸지 고르는 것이 과제에 포함됩니다. 목록에 없는 모델을 써도 되며, 선택과 배제의 이유를 보고서에 적습니다.</p>
+<h4 class="sec">참고문헌</h4>
+<ul class="refs">
+<li>Muller et al. VEGF and the Fab fragment of a humanized neutralizing antibody: crystal structure of the complex. <em>Structure</em> 1998. (1BJ1)</li>
+<li>Chen et al. Selection and analysis of an optimized anti-VEGF antibody: crystal structure of an affinity-matured Fab in complex with antigen. <em>J Mol Biol</em> 1999. (1CZ8)</li>
+<li>Davies &amp; Riechmann. Antibody VH domains as small recognition units. <em>Nat Biotechnol</em> 1995. 사람 VH에 G44E·L45R·W47G 도입.</li>
+<li>Riechmann. Rearrangement of the former VL interface in the solution structure of a camelised, single antibody VH domain. <em>J Mol Biol</em> 1996. (1VHP)</li>
+<li>Conrath et al. Antigen binding and solubility effects upon the veneering of a camel VHH in framework-2 to mimic a VH. <em>J Mol Biol</em> 2005. 부분 카멜화에서 결합 소실 보고.</li>
+<li>브롤루시주맙 리뷰. 약 26 kDa scFv, 6 mg 투여 시 애플리버셉트 2 mg 대비 약 11배 몰수.</li>
+</ul>
+</div>
+<div class="pager">
+<a href="05.html">← PD-L1 결합 나노바디의 에피토프 예측</a>
+<a href="07.html">CD19×CD3 이중항체의 링커 최적화 →</a>
+</div>
+<footer class="site">CUBE 2027</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/molstar@5.13.1/build/viewer/molstar.js"></script>
+<script>
+(function () {
+  var OPTS = { layoutIsExpanded: false, layoutShowControls: false, layoutShowSequence: false,
+    layoutShowLog: false, layoutShowLeftPanel: false, viewportShowExpand: true,
+    viewportShowSelectionMode: false, viewportShowAnimation: false,
+    pdbProvider: 'rcsb', emdbProvider: 'rcsb' };
+  function fail(host, pdb) {
+    host.removeAttribute('data-ready');
+    var n = host.querySelector('.mol-note');
+    if (n) { n.textContent = pdb + ' 구조를 불러오지 못했습니다'; }
+  }
+  function init(host) {
+    if (host.getAttribute('data-ready')) { return; }
+    host.setAttribute('data-ready', '1');
+    var pdb = host.getAttribute('data-pdb');
+    if (typeof molstar === 'undefined') { fail(host, pdb); return; }
+    molstar.Viewer.create(host, OPTS).then(function (v) {
+      var n = host.querySelector('.mol-note'); if (n) { n.remove(); }
+      return v.loadPdb(pdb);
+    }).catch(function () { fail(host, pdb); });
+  }
+  function start() {
+    var hosts = document.querySelectorAll('.mol-view');
+    if (!('IntersectionObserver' in window)) {
+      Array.prototype.forEach.call(hosts, init); return;
+    }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); init(e.target); } });
+    }, { rootMargin: '300px 0px' });
+    Array.prototype.forEach.call(hosts, function (h) { io.observe(h); });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else { start(); }
+})();
+</script>
+</body>
+</html>

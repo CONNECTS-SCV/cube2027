@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSP90&#945; 결합 후보 선별 · CUBE 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="home" href="index.html"><span class="brand">CUBE 2027</span></a>
+  <p>Curieus Biosimulation Exercise</p>
+</header>
+<div class="card" id="p01">
+<div class="hd"><span class="id">01</span><h3 class="ttl">HSP90&#945; 결합 후보 선별</h3><span class="tag">루키 리그</span></div>
+<h4 class="sec">1. 문제 배경</h4>
+<div class="box"><ul>
+<li><strong>HSP90</strong>은 다른 단백질이 제 모양을 잡도록 돕는 샤페론이며, 증식이 빠르고 불안정한 단백질을 많이 만들어 내는 암세포가 특히 크게 의존합니다.</li>
+<li>HSP90을 저해하면 의존하던 단백질들이 한꺼번에 분해되므로 여러 경로를 동시에 끊는 항암 전략으로 오래 연구되었습니다. 다만 현재까지 <strong>승인된 HSP90 저해제는 없으며</strong>, 임상에서 독성과 내성으로 중단된 사례가 반복되었습니다.</li>
+<li>HSP90의 <strong>ATP</strong> 결합 자리는 <strong>N말단 도메인</strong>에 있고, 다른 분자가 이 자리를 차지하면 샤페론 기능이 멈추므로 알려진 저해제 대부분이 이 포켓을 표적으로 합니다. 포켓 안쪽의 <strong>Asp93</strong>은 ATP의 아데닌과 수소결합을 이루는 잔기이며, <strong>레조르시놀</strong> 골격을 가진 저해제들도 같은 잔기와 수소결합을 공유합니다.</li>
+<li>기준 리간드 <strong>AUY922(루미네스핍)</strong>는 2008년에 보고된 4,5-디아릴이속사졸 계열 HSP90 저해제로, 골격 최적화 과정과 공결정 구조가 같은 논문에 함께 실렸습니다. 결합 자세가 공개되어 있어 재도킹으로 방법 자체를 점검할 수 있습니다.</li>
+<li>실제 연구에서는 화합물 전부를 시험하지 않습니다. 시약 비용과 어세이 일정 때문에 몇 종만 먼저 선택해 결과를 본 뒤 다음 라운드를 정합니다.</li>
+<li>본 과제에서는 <strong>2VCI 구조(HSP90&#945; N말단–AUY922 공결정)</strong>를 기준으로, 구매 가능한 <strong>후보 20종</strong> 가운데 실험할 3종을 선별하고자 합니다.</li>
+</ul></div>
+<figure class="mol"><div class="mol-view" data-pdb="2VCI"><p class="mol-note">2VCI 구조를 불러오는 중</p></div><figcaption>HSP90&#945; N말단 도메인과 4,5-디아릴이속사졸 저해제의 공결정, 2.0 Å. <a href="https://www.rcsb.org/structure/2VCI" target="_blank" rel="noopener">RCSB 2VCI</a></figcaption></figure>
+<h4 class="sec">2. 과제 내용</h4>
+<div class="box"><ul>
+<li><strong>2VCI</strong> 구조를 참고하여 HSP90&#945;의 ATP 포켓을 정의하세요.</li>
+<li>기준 리간드 AUY922를 같은 포켓에 재도킹하고 공결정 자세와 비교해, 선택한 방법이 이 계에서 작동하는지 점검하세요.</li>
+<li>후보 20종을 동일한 포켓 정의와 동일한 설정으로 평가하세요.</li>
+<li>실험할 3종을 선정하고 실험 순서를 정하세요. 선정 근거는 점수 하나가 아니라 포켓과의 접촉 양상으로 제시하세요.</li>
+</ul></div>
+<h4 class="sec">3. 핵심 분석 과제</h4>
+<ul><li>2VCI 기반 HSP90&#945; ATP 포켓 및 Asp93 위치 확인</li></ul>
+<div class="box"><ul>
+<li>기준 리간드 재도킹과 공결정 자세 비교</li>
+<li>후보 20종의 동일 조건 도킹</li>
+<li>후보별 Asp93 접촉 여부 평가</li>
+<li>후보별 포켓 충전 정도 비교</li>
+<li>선정 3종의 결합 양상 비교</li>
+<li>실험 순서 결정과 근거 제시</li>
+</ul></div>
+<h4 class="sec">4. 참고 데이터셋</h4>
+<div class="box"><ul>
+<li><strong>PDB 2VCI</strong> : HSP90&#945; N말단 도메인–4,5-디아릴이속사졸 공결정, X선 2.0 Å</li>
+<li><strong>D3R 2015</strong> : 공개 HSP90 구조와 활성 순위 세트, 방법 점검용</li>
+</ul></div>
+<p class="refs">후보 20종 목록. 구매 가능하고 사람 HSP90&#945; 대상 활성 측정 기록이 공개되지 않은 화합물로 구성합니다.</p>
+<div class="tablewrap"><table><thead><tr><th class="nw">번호</th><th class="nw">ChEMBL ID</th><th>화합물명</th><th>SMILES</th><th class="nw">분자량</th></tr></thead><tbody>
+<tr><td class="nw">01</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">02</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">03</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">04</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">05</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">06</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">07</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">08</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">09</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">10</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">11</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">12</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">13</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">14</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">15</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">16</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">17</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">18</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">19</td><td class="nw"></td><td></td><td></td><td></td></tr>
+<tr><td class="nw">20</td><td class="nw"></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h4 class="sec">5. 추천 Biosimulation 도구</h4>
+<div class="tablewrap"><table><thead><tr><th class="nw">작업</th><th>모델</th></tr></thead><tbody>
+<tr><td class="nw">구조 전처리</td><td><code>fixpdb</code></td></tr>
+<tr><td class="nw">포켓 탐지</td><td><code>seq2pocket</code></td></tr>
+<tr><td class="nw">리간드 도킹</td><td><code>gnina</code> · <code>diffdock</code> · <code>surfdock</code> · <code>flowdock</code> · <code>equibind</code></td></tr>
+<tr><td class="nw">유연 도킹</td><td><code>dynamicbind</code></td></tr>
+<tr><td class="nw">접촉 분석</td><td><code>plip</code> · <code>prodigy</code></td></tr>
+<tr><td class="nw">결합 친화도 점수</td><td><code>pignet2</code></td></tr>
+<tr><td class="nw">분자동역학</td><td><code>openmm</code> · <code>bioemu</code></td></tr>
+<tr><td class="nw">ADMET·독성 예측</td><td><code>admet-ai</code> · <code>herg</code> · <code>dilipred</code> · <code>structoxnet</code></td></tr>
+</tbody></table></div>
+<p class="refs">어느 모델을 쓸지 고르는 것이 과제에 포함됩니다. 목록에 없는 모델을 써도 되며, 선택과 배제의 이유를 보고서에 적습니다.</p>
+<h4 class="sec">참고문헌</h4>
+<ul class="refs">
+<li>Brough et al. 4,5-Diarylisoxazole Hsp90 chaperone inhibitors: potential therapeutic agents for the treatment of cancer. <em>J Med Chem</em> 2008. (2VCI 원저)</li>
+</ul>
+</div>
+<div class="pager">
+<span></span>
+<a href="02.html">TEAD1·2 선택적 소분자 설계 →</a>
+</div>
+<footer class="site">CUBE 2027</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/molstar@5.13.1/build/viewer/molstar.js"></script>
+<script>
+(function () {
+  var OPTS = { layoutIsExpanded: false, layoutShowControls: false, layoutShowSequence: false,
+    layoutShowLog: false, layoutShowLeftPanel: false, viewportShowExpand: true,
+    viewportShowSelectionMode: false, viewportShowAnimation: false,
+    pdbProvider: 'rcsb', emdbProvider: 'rcsb' };
+  function fail(host, pdb) {
+    host.removeAttribute('data-ready');
+    var n = host.querySelector('.mol-note');
+    if (n) { n.textContent = pdb + ' 구조를 불러오지 못했습니다'; }
+  }
+  function init(host) {
+    if (host.getAttribute('data-ready')) { return; }
+    host.setAttribute('data-ready', '1');
+    var pdb = host.getAttribute('data-pdb');
+    if (typeof molstar === 'undefined') { fail(host, pdb); return; }
+    molstar.Viewer.create(host, OPTS).then(function (v) {
+      var n = host.querySelector('.mol-note'); if (n) { n.remove(); }
+      return v.loadPdb(pdb);
+    }).catch(function () { fail(host, pdb); });
+  }
+  function start() {
+    var hosts = document.querySelectorAll('.mol-view');
+    if (!('IntersectionObserver' in window)) {
+      Array.prototype.forEach.call(hosts, init); return;
+    }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); init(e.target); } });
+    }, { rootMargin: '300px 0px' });
+    Array.prototype.forEach.call(hosts, function (h) { io.observe(h); });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else { start(); }
+})();
+</script>
+</body>
+</html>
