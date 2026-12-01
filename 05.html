@@ -48,7 +48,7 @@
 <h4 class="sec">4. 참고 데이터셋</h4>
 <div class="box"><ul>
 <li><strong>PDB 5JDS</strong> : PD-L1&ndash;나노바디 KN035(엔바폴리맙) 공결정, 1.7 Å. 대조 쌍</li>
-<li><strong>US20190023793A1 SEQ ID NO: 8</strong> : 항 PD-L1 나노바디 VHH 서열. 복합체 구조 비공개</li>
+<li><strong>US20190023793A1 SEQ ID NO: 8</strong> : 항 PD-L1 나노바디 VHH 서열. 복합체 구조는 공개되지 않았습니다. 서열은 문제 공개 시 FASTA로 함께 배포합니다</li>
 <li><strong>항원</strong> : 사람 PD-L1 세포외 도메인 (5JDS 체인 A)</li>
 </ul></div>
 <h4 class="sec">5. 추천 Biosimulation 도구</h4>
@@ -67,6 +67,22 @@
 <ul class="refs">
 <li>US20190023793A1. Anti-PD-L1 nanobody and use thereof. (본 과제 서열 출처)</li>
 </ul>
+<div class="int-box">
+<h4><span class="tag int">비공개</span> 변별점</h4>
+<ul>
+<li>코폴딩과 도킹 결과가 어긋났을 때 한쪽을 임의로 버렸는가, 둘을 함께 제시했는가</li>
+<li>확신도를 전 영역에 같게 매겼는가. 그러면 근거가 없는 것이다</li>
+<li>신뢰도 지표의 절대값을 그대로 근거로 썼는가. 대조 쌍에서 그 지표가 어느 범위에 나오는지 먼저 봤는가</li>
+</ul>
+<h4><span class="tag int">비공개</span> 출제 전 확정</h4>
+<ul>
+<li>US20190023793A1의 VHH SEQ ID NO: 8을 본 과제 서열로 지정했습니다. 대안은 같은 특허의 SEQ ID NO: 14, 또는 CN106397592A의 SEQ ID NO: 25~32입니다.</li>
+<li>서열 본문을 아직 넣지 못했습니다. Google Patents와 FreePatentsOnline이 자동 접근을 차단해(503·403) 받지 못했고, NCBI 단백질 DB의 특허 구역에서도 조회되지 않았습니다. 특허 PDF의 서열 목록에서 직접 복사해 cube/cards.json에 넣어야 합니다.</li>
+<li>서열을 추출한 뒤 RCSB 서열 검색을 한 번 돌려 복합체 구조가 실제로 없는지 확인할 것. 치료용 항체 DB의 구조 없음 주석은 틀린 사례가 확인된 바 있습니다(설계노트 U-17).</li>
+<li>PD-L1을 고른 이유 — 세포외 도메인이 작고, 나노바디 사례와 특허가 많으며, PD-1 결합면이라는 기능적 기준면이 있습니다.</li>
+<li>확신도 등급의 단계 수를 지정할지, 참가자가 정하게 할지 정할 것</li>
+</ul>
+</div>
 </div>
 <div class="pager">
 <a href="04.html">← 종 선택적 바인더 설계</a>

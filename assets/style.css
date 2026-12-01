@@ -50,6 +50,7 @@ tbody tr:last-child td { border-bottom: none; }
 .lead { color: var(--muted); font-size: .9375rem; margin-bottom: 2.5rem; }
 .refs { font-size: .8125rem; color: var(--muted); }
 .refs li { margin-bottom: .25rem; }
+td.smi code { font-size: .6875rem; word-break: break-all; background: none; padding: 0; }
 .toc { margin: 0 0 1rem; padding: 0; list-style: none; }
 .toc .group { font-size: .75rem; letter-spacing: .06em; color: var(--muted);
   margin: 1.75rem 0 .5rem; font-weight: 600; }
