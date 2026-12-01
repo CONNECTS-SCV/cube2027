@@ -23,7 +23,7 @@
 <li>블리나투모맙은 <strong>탠덤 scFv</strong> 형식입니다. 항 CD19 scFv와 항 CD3 scFv가 단일 폴리펩타이드 <strong>504잔기</strong>로 이어져 있고, 각 scFv 안에서도 VH와 VL이 링커로 묶여 있습니다. 링커로는 글라이신과 세린의 반복 서열을 사용합니다.</li>
 <li><strong>링커 길이가 기능을 좌우</strong>합니다. 짧으면 같은 사슬 안의 VH와 VL이 짝을 이루지 못해 다른 사슬과 교차 결합하고 두 항원에 동시에 닿지 못합니다. 길면 배치가 흐트러지고 단백질 분해효소에 끊길 위험과 응집 위험이 올라갑니다. 적정 범위는 그 사이에 있습니다.</li>
 <li>이 과제에는 <strong>지정된 평가 지표가 없습니다</strong>. 유연한 링커는 구조 예측 신뢰도 지표가 낮게 나오는 구간이라 단일 지표로 품질을 가를 수 없으며, 무엇으로 측정할지 정하는 일 자체가 과제에 포함됩니다.</li>
-<li>본 과제에서는 <strong>블리나투모맙의 링커 구성(scFv 내부 15잔기, scFv 사이 5잔기)</strong>을 기준으로, 두 scFv 사이 링커의 길이와 서열을 최적화하고자 합니다.</li>
+<li>본 과제에서는 블리나투모맙과 같은 링커 구성(scFv 내부 15잔기, scFv 사이 5잔기)으로 조립한 <strong>CD19&times;CD3 탠덤 scFv</strong>를 기준으로, 두 scFv 사이 링커의 길이와 서열을 최적화하고자 합니다.</li>
 </ul></div>
 <figure class="mol"><div class="mol-view" data-pdb="1XIW"><p class="mol-note">1XIW 구조를 불러오는 중</p></div><figcaption>사람 CD3&epsilon;&delta; 이량체와 UCHT1 scFv의 복합체, 1.9 Å. <a href="https://www.rcsb.org/structure/1XIW" target="_blank" rel="noopener">RCSB 1XIW</a></figcaption></figure>
 <h4 class="sec">2. 과제 내용</h4>
@@ -50,7 +50,7 @@
 <div class="box"><ul>
 <li><strong>PDB 6AL5</strong> : CD19 세포외 도메인&ndash;B43 Fab 복합체, 3.0 Å</li>
 <li><strong>PDB 1XIW</strong> : 사람 CD3&epsilon;&delta; 이량체&ndash;UCHT1 scFv 복합체, 1.9 Å</li>
-<li><strong>블리나투모맙 링커 구성</strong> : 단일 사슬 504잔기. scFv 내부 VH-VL 링커 15잔기 (G<sub>4</sub>S)<sub>3</sub>, 두 scFv 사이 링커 5잔기 G<sub>4</sub>S. 전체 서열은 문제 공개 시 FASTA로 함께 배포합니다</li>
+<li><strong>기준 구조체</strong> : 항 CD19 scFv(B43, 6AL5 유래) &ndash; 링커 &ndash; 항 CD3 scFv(UCHT1, 1XIW 유래)를 이은 탠덤 scFv, 총 499잔기. scFv 내부 VH-VL 링커 15잔기 (G<sub>4</sub>S)<sub>3</sub>, 두 scFv 사이 링커 5잔기 G<sub>4</sub>S. 블리나투모맙과 같은 링커 구성입니다<br><a href="data/cd19xcd3-construct.fasta">FASTA</a></li>
 </ul></div>
 <p class="refs">이 과제에 한해 플랫폼 밖 도구를 허용합니다. 사용한 도구와 설정을 전부 기재하세요.</p>
 <h4 class="sec">5. 추천 Biosimulation 도구</h4>
@@ -80,7 +80,7 @@
 <h4><span class="tag int">비공개</span> 출제 전 확정</h4>
 <ul>
 <li>두 scFv 사이 링커를 5잔기로 확정했습니다. 출처에 25잔기라는 그림 설명도 있으나, 전체 504잔기에서 가변 도메인 4개(약 460잔기)를 빼면 링커 총량이 약 40~45잔기이므로 15 + 5 + 15 쪽이 맞습니다. 서열 목록으로 한 번 더 대조할 것.</li>
-<li>블리나투모맙 전체 서열을 아직 파일로 준비하지 않았습니다. FDA 라벨 또는 특허 서열 목록에서 확보해 05번처럼 FASTA로 동봉할 것. 같은 작업에서 링커 길이 5잔기도 대조됩니다.</li>
+<li>기준 구조체를 블리나투모맙 서열 대신 공개 구조에서 조립했습니다. 항 CD19는 6AL5의 B43 Fab에서 VH 124·VL 111을, 항 CD3는 1XIW의 UCHT1 scFv에서 VH 122·VL 107을 잘라 15-5-15 링커로 이었습니다. 총 499잔기입니다. 블리나투모맙 자체 서열은 KEGG에도 실려 있지 않고 특허·라벨에서 확보해야 하는데, 링커 구성만 같으면 과제가 성립하므로 공개 출처만으로 자족하게 했습니다.</li>
 <li>최종평가에서 가장 어려운 문제로 분류됐습니다. 포맷과 두 항원을 고정해 범위를 줄였습니다.</li>
 <li>외부 도구 허용은 제안자 의견을 반영한 것입니다.</li>
 <li>설계안을 실험으로 확인할지, 한다면 어떤 측정을 쓸지 정할 것</li>

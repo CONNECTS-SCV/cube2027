@@ -48,7 +48,7 @@
 <div class="box"><ul>
 <li><strong>PDB 2VCI</strong> : HSP90&#945; N말단 도메인–4,5-디아릴이속사졸 공결정, X선 2.0 Å</li>
 <li><strong>D3R 2015</strong> : 공개 HSP90 구조와 활성 순위 세트, 방법 점검용</li>
-<li><strong>후보 20종</strong> : 아래 표. ChEMBL ID와 SMILES, 분자량</li>
+<li><strong>후보 20종</strong> : 아래 표. <a href="data/hsp90-candidates.csv">CSV</a> · <a href="data/hsp90-candidates.sdf">SDF</a>로도 제공합니다</li>
 </ul></div>
 <p class="refs">후보 20종입니다. 모두 ChEMBL에 등재되어 있고, 사람 HSP90&#945; 타깃에 활성 측정 기록이 없는 것만 골랐습니다. 목록은 <a href="data/hsp90-candidates.csv">CSV</a>로도 내려받을 수 있습니다.</p>
 <div class="tablewrap"><table><thead><tr><th class="nw">번호</th><th class="nw">ChEMBL ID</th><th>SMILES</th><th class="nw">분자량</th></tr></thead><tbody>
@@ -102,8 +102,8 @@
 <li>구성은 레조르시놀-이속사졸 유사체 10, 퓨린계 1, 무관 화합물 9이며 번호는 무작위로 섞어 군이 드러나지 않게 했습니다. 섞는 순서는 고정 시드라 다시 빌드해도 같습니다.</li>
 <li>검색과 LLM을 허용하므로 활성 기록이 있는 화합물을 섞으면 답이 그대로 조회됩니다. 내부 정답은 두지 않고 채점은 과정만 봅니다.</li>
 <li>유사체의 공개 활성 자료를 근거로 든 제출물은 감점하지 않습니다. 구조-활성 관계를 끌어온 것이므로 설계 논리 30점에 해당합니다.</li>
-<li>SMILES에서 3D 구조를 만들어 SDF로 배포할지, CSV만 줄지 정할 것. 현재는 CSV만 있습니다.</li>
-<li>20종을 실제로 도킹에 통과시켜 실패가 없는지 확인할 것</li>
+<li>CSV와 SDF를 모두 배포합니다. SDF는 RDKit ETKDGv3로 3D 좌표를 만들고 MMFF로 최적화했으며, 20종 전부 생성에 성공했습니다. SMILES에서 다시 계산한 분자량이 ChEMBL 값과 모두 일치합니다.</li>
+<li>20종을 실제로 도킹에 통과시켜 실패가 없는지 확인할 것. 구조 생성 단계는 통과했으므로 남은 것은 도킹 자체입니다.</li>
 <li>도킹 모델 2종으로 돌려 상위 3종이 갈리는지 확인. 갈리지 않으면 후보 구성 교체</li>
 <li>ADMET를 가산점으로 둘지, 가산 상한을 몇 점으로 둘지</li>
 </ul>

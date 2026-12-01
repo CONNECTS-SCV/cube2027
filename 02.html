@@ -49,13 +49,14 @@
 </ul></div>
 <h4 class="sec">4. 참고 데이터셋</h4>
 <div class="box"><ul>
-<li><strong>PDB 7CMM</strong> : TEAD1-YBD–K-975 복합체, 3.5 Å. K-975가 Cys359와 공유결합</li>
+<li><strong>PDB 8Q68</strong> : TEAD1-YBD&ndash;SWTX-143 복합체, 1.58 Å. 비가역 결합</li>
+<li><strong>PDB 7CMM</strong> : TEAD1-YBD&ndash;K-975 복합체, 3.5 Å. K-975가 Cys359와 공유결합하는 모습. 해상도가 낮아 포켓 비교보다 결합 양식 참고용</li>
 <li><strong>PDB 8CUH</strong> : 사람 TEAD2–TM2 복합체, 2.4 Å. 가역 결합</li>
 <li><strong>PDB 7CNL</strong> : TEAD3–VT105 복합체, 2.6 Å</li>
 <li><strong>PDB 8CAA</strong> : TEAD4–YTP-13 복합체, 2.0 Å</li>
 <li><strong>기준 물질 LC-TD-05</strong> : TEAD1 116.6 ± 21.7 nM, TEAD2 168.7 ± 17.1 nM, TEAD4 68.3 ± 18.2 nM, TEAD3 저활성</li>
 </ul></div>
-<p class="refs">네 구조는 결합 리간드와 해상도가 서로 다릅니다. 7CMM이 3.5 Å로 가장 거칠며, 아형 간 차이를 읽을 때 이 점을 고려해야 합니다.</p>
+<p class="refs">아형별 포켓 비교에는 8Q68(1.58 Å) · 8CUH(2.4 Å) · 7CNL(2.6 Å) · 8CAA(2.0 Å)를 씁니다. 결합한 리간드가 서로 다르므로 전처리를 통일하고 그 방식을 적으세요.</p>
 <h4 class="sec">5. 추천 Biosimulation 도구</h4>
 <div class="tablewrap"><table><thead><tr><th class="nw">작업</th><th>모델</th></tr></thead><tbody>
 <tr><td class="nw">단백질-리간드 코폴딩</td><td><code>boltz</code> · <code>chai</code> · <code>protenix</code> · <code>openfold3</code></td></tr>
@@ -74,18 +75,19 @@
 <li>Kaneda et al. The novel potent TEAD inhibitor K-975 inhibits YAP1/TAZ-TEAD protein-protein interactions. <em>Am J Cancer Res</em> 2020. (7CMM)</li>
 <li>Discovery of a new class of reversible TEA-domain transcription factor inhibitors with a novel binding mode. <em>eLife</em> 2022. (8CUH)</li>
 <li>Small molecule inhibitors of TEAD auto-palmitoylation selectively inhibit proliferation and tumor growth of NF2-deficient mesothelioma. <em>Mol Cancer Ther</em> 2021. (7CNL)</li>
+<li>Crystal structure of TEAD1-YBD in complex with irreversible compound SWTX-143. <em>Mol Cancer Ther</em> 2024. (8Q68)</li>
 </ul>
 <div class="int-box">
 <h4><span class="tag int">비공개</span> 변별점</h4>
 <ul>
 <li>도킹 점수 차이만으로 아형 선택성을 판정했는가. 아형 간 점수 차는 모델 분해능보다 작은 경우가 많다</li>
-<li>해상도가 3.5~2.0 Å로 다른 네 구조를 그대로 비교했는가, 전처리를 통일했는가</li>
+<li>결합 리간드가 서로 다른 네 구조를 그대로 비교했는가, 전처리를 통일했는가</li>
 </ul>
 <h4><span class="tag int">비공개</span> 출제 전 확정</h4>
 <ul>
 <li>치환 개수 상한을 2개로 둔 것은 합성 부담 때문입니다. 상한을 유지할지 재검토할 것</li>
 <li>아형별 활성 확인 방법을 정할 것. 네 아형 리포터 어세이가 후보</li>
-<li>7CMM이 3.5 Å이라 네 구조 중 가장 거칩니다. 더 나은 TEAD1 구조가 있는지 한 번 더 조회할 것</li>
+<li>TEAD1 구조를 7CMM(3.5 Å)에서 8Q68(1.58 Å, SWTX-143 비가역 저해제, Mol Cancer Ther 2024)로 교체했습니다. 7CMM은 K-975의 Cys359 공유결합을 보여 주는 참고 구조로만 남겼습니다. 이제 네 구조의 해상도가 1.58~2.6 Å입니다.</li>
 </ul>
 </div>
 </div>
