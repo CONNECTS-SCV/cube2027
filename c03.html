@@ -13,10 +13,12 @@
 <div class="wrap">
 <header class="site">
   <a class="home" href="index.html"><span class="brand">CUBE 2027</span></a>
-  <p>Curieus Biosimulation Exercise</p>
+  <p>Curieus Biosimulation Exercise · <a href="rules.html">제출물과 채점</a></p>
 </header>
-<div class="card" id="p06">
-<div class="hd"><span class="id">06</span><h3 class="ttl">VEGF 결합 단일 도메인 항체 설계</h3><span class="tag">챌린지 리그</span></div>
+<div class="card" id="c03">
+<div class="hd"><span class="id">챌린지 03</span><h3 class="ttl">VEGF 결합 단일 도메인 항체 설계</h3><span class="tag">대학생 이상 · 항체</span></div>
+<p class="poster-sub">포스터 주제: 항체를 나노바디로 전환하기</p>
+
 <h4 class="sec">1. 문제 배경</h4>
 <div class="box"><ul>
 <li>VEGF는 새 혈관을 만들도록 지시하는 성장인자입니다. 눈 안에서 이 신호가 과하면 망막 아래에 비정상 혈관이 자라 삼출물이 새어 나오고 시력이 떨어집니다. 습성 황반변성과 당뇨병성 황반부종이 그런 질환이고, 치료는 VEGF를 붙잡는 약을 <strong>눈 안에 직접 주사</strong>하는 방식입니다.</li>
@@ -25,9 +27,11 @@
 <li>기존 항체의 결합을 단일 도메인으로 옮기는 일이 늘 가능하지는 않습니다. 일반 항체는 VH와 VL이 함께 항원을 잡기 때문에, 경쇄를 떼면 결합면의 일부가 사라지는 경우가 많습니다. 다만 그 몫은 항체마다 크게 다릅니다. <strong>떼어 내도 되는지는 먼저 재 봐야 알 수 있고, 그것이 이 과제의 첫 단계입니다.</strong></li>
 <li>VH를 단독으로 두면 다른 문제가 생깁니다. VL이 덮고 있던 면이 노출되는데 이 면은 소수성이라 분자끼리 달라붙어 <strong>응집</strong>하고 발현량과 용해도가 떨어집니다. VHH는 같은 자리에 친수성 잔기를 두어 혼자서도 안정하며, 차이가 나는 위치는 FR2의 네 곳으로 <strong>Kabat 번호 37·44·45·47</strong>입니다. 이 자리를 바꾸는 접근을 <strong>카멜화</strong>라고 하고, Davies와 Riechmann이 사람 VH에 <strong>G44E·L45R·W47G</strong>를 넣은 것이 시작입니다. 네 자리 중 세 자리만 바꾼 부분 카멜화에서 백본이 변형되고 항원 결합이 사라진 보고도 있습니다.</li>
 <li>한 가지 더 조심할 점이 있습니다. 경쇄가 항원에 닿지 않더라도 VH–VL 계면을 통해 <strong>CDRH3의 배좌를 붙들고 있는 경우</strong>가 보고되어 있습니다. 접촉이 없다고 해서 없어도 되는 것은 아니며, 경쇄가 간접적으로 하던 일을 무엇으로 대신할지가 설계의 핵심이 됩니다.</li>
-<li>본 과제에서는 <strong>1BJ1 구조(VEGF–인간화 항 VEGF Fab 복합체)</strong>를 출발점으로, VEGF 결합을 유지하는 단일 도메인을 설계하고자 합니다.</li>
+<li>본 과제에서는 <strong>1BJ1 구조(VEGF–인간화 항-VEGF Fab 복합체, 베바시주맙 계열)</strong>를 출발점으로, VEGF 결합을 유지하는 단일 도메인을 설계하고자 합니다.</li>
 </ul></div>
+
 <figure class="mol"><div class="mol-view" data-pdb="1BJ1"><p class="mol-note">1BJ1 구조를 불러오는 중</p></div><figcaption>VEGF와 인간화 중화항체 Fab의 복합체, 2.4 Å. 중쇄가 결합면의 대부분을 차지하고 경쇄는 가장자리에만 닿습니다. <a href="https://www.rcsb.org/structure/1BJ1" target="_blank" rel="noopener">RCSB 1BJ1</a></figcaption></figure>
+
 <h4 class="sec">2. 과제 내용</h4>
 <div class="box"><ul>
 <li><strong>1BJ1</strong>에서 VEGF와 접촉하는 잔기를 중쇄와 경쇄로 나누어 정량하고, 경쇄가 차지하는 몫을 수치로 제시하세요.</li>
@@ -36,9 +40,10 @@
 <li>설계 전후의 VEGF 결합과 단독 안정성을 같은 방법으로 측정하세요. CDRH3 배좌가 유지되는지 함께 확인하세요.</li>
 <li>결합 손실이 생겼다면 그 크기를 제시하고, 유리체 내 주사용 분자로 쓰기에 견딜 수준인지 판단하세요. 분자량이 줄어 같은 부피에 더 많은 몰수를 넣을 수 있다는 점을 함께 고려하세요.</li>
 </ul></div>
+
 <h4 class="sec">3. 핵심 분석 과제</h4>
-<ul><li>1BJ1 기반 VEGF 계면의 사슬별 기여도 분리</li></ul>
 <div class="box"><ul>
+<li>1BJ1 기반 VEGF 계면의 사슬별 기여도 분리</li>
 <li>중쇄 접촉 잔기와 경쇄 접촉 잔기 목록 작성</li>
 <li>경쇄 기여도를 접촉 잔기 수와 매몰 면적으로 정량</li>
 <li>VH–VL 계면에서 CDRH3 배좌를 지지하는 접촉 특정</li>
@@ -50,6 +55,7 @@
 <li>단독 도메인의 용해도·응집 경향 평가</li>
 <li>결합 손실과 분자량 감소의 득실 판단</li>
 </ul></div>
+
 <h4 class="sec">4. 참고 데이터셋</h4>
 <div class="box"><ul>
 <li><strong>PDB 1BJ1</strong> : VEGF–인간화 중화항체 Fab 복합체, 2.4 Å</li>
@@ -59,6 +65,7 @@
 <li><strong>참고 분자</strong> : 브롤루시주맙 약 26 kDa scFv, 라니비주맙 약 48 kDa Fab, 베바시주맙 전체 IgG</li>
 </ul></div>
 <p class="refs">VEGF는 이량체이고 1BJ1에는 Fab 두 분자가 들어 있습니다. 구조는 전체를 그대로 제공하므로, 어느 쌍을 기준으로 계산했는지 적고 두 쌍의 값이 다르면 그 차이도 제시하세요.</p>
+
 <h4 class="sec">5. 추천 Biosimulation 도구</h4>
 <div class="tablewrap"><table><thead><tr><th class="nw">작업</th><th>모델</th></tr></thead><tbody>
 <tr><td class="nw">항체 단독 구조 예측</td><td><code>abodybuilder3</code> · <code>nbforge</code></td></tr>
@@ -75,41 +82,23 @@
 <tr><td class="nw">발현</td><td><code>expression_rescue</code></td></tr>
 </tbody></table></div>
 <p class="refs">어느 모델을 쓸지 고르는 것이 과제에 포함됩니다. 목록에 없는 모델을 써도 되며, 선택과 배제의 이유를 보고서에 적습니다.</p>
+
 <h4 class="sec">참고문헌</h4>
 <ul class="refs">
-<li>Muller et al. VEGF and the Fab fragment of a humanized neutralizing antibody: crystal structure of the complex. <em>Structure</em> 1998. (1BJ1)</li>
-<li>Chen et al. Selection and analysis of an optimized anti-VEGF antibody: crystal structure of an affinity-matured Fab in complex with antigen. <em>J Mol Biol</em> 1999. (1CZ8)</li>
-<li>Davies &amp; Riechmann. Antibody VH domains as small recognition units. <em>Nat Biotechnol</em> 1995. 사람 VH에 G44E·L45R·W47G 도입.</li>
-<li>Riechmann. Rearrangement of the former VL interface in the solution structure of a camelised, single antibody VH domain. <em>J Mol Biol</em> 1996. (1VHP)</li>
-<li>Conrath et al. Antigen binding and solubility effects upon the veneering of a camel VHH in framework-2 to mimic a VH. <em>J Mol Biol</em> 2005. 부분 카멜화에서 결합 소실 보고.</li>
-<li>브롤루시주맙 리뷰. 약 26 kDa scFv, 6 mg 투여 시 애플리버셉트 2 mg 대비 약 11배 몰수.</li>
-</ul>
-<div class="int-box">
-<h4><span class="tag int">비공개</span> 변별점</h4>
-<ul>
-<li>사슬별 기여를 재지 않고 경쇄가 필요 없다고 단정했는가. 배경에 수치를 주지 않았으므로 직접 계산해야 한다</li>
-<li>경쇄가 항원에 닿지 않으면서 CDRH3 배좌를 지지하는 접촉을 찾아냈는가. 이 문제의 함정이 여기에 있다</li>
-<li>두 전략을 모두 설계해 비교했는가, 한쪽만 했는가</li>
-<li>카멜화 네 자리 중 몇 개를 바꿨고 그 조합을 고른 이유가 있는가</li>
-<li>결합 손실을 숨기지 않고 수치로 제시했는가. 분자량 감소와 견주어 판단했는가</li>
-<li>면역원성이 올라갈 치환을 넣고 언급하지 않았는가</li>
-</ul>
-<h4><span class="tag int">비공개</span> 출제 전 확정</h4>
-<ul>
-<li>타깃 변경 이력 — 트라스투주맙(경쇄 CDR3 H91이 HER2와 직접 접촉), 인플루엔자 HA(CR6261, 경쇄 접촉 0이나 항원이 큼)를 거쳐 VEGF로 정했습니다.</li>
-<li>1BJ1의 사슬별 접촉을 직접 계산한 결과입니다. 4.5 Å 기준 원자쌍으로 중쇄 400, 경쇄 19였고 경쇄 비중이 약 5%입니다. 같은 기준으로 5GGS(PD-1/펨브롤리주맙)는 32%, 5BVP(IL-1β/카나키누맙)는 28%, 3WD5(TNF/아달리무맙)는 경쇄가 더 컸습니다.</li>
-<li>1BJ1의 항체는 베바시주맙 계열의 인간화 Fab입니다. 참가자에게 베바시주맙이라고 단정해 제시할지, 구조 그대로 인간화 항 VEGF Fab로 둘지 정할 것</li>
-<li>설계안을 실험으로 확인할지, 한다면 어떤 측정을 쓸지 정할 것</li>
-<li>정종관 제안의 항체 VHH화와 이대희 제안을 이 한 문제로 합쳤습니다.</li>
-<li>1BJ1 전체를 그대로 제공하기로 했습니다. VEGF 이량체에 Fab 두 분자가 붙은 구조이고 한 쌍만 떼면 이량체 계면이 사라져 자연스럽지 않습니다. 대신 어느 쌍으로 계산했는지 적게 하고, 두 쌍의 값이 다르면 그 차이도 보고하게 합니다.</li>
+<li>Muller <em>et al.</em> VEGF and the Fab fragment of a humanized neutralizing antibody: crystal structure of the complex. <em>Structure</em> 1998;6(9):1153–1167. (PDB 1BJ1)</li>
+<li>Chen <em>et al.</em> Selection and analysis of an optimized anti-VEGF antibody: crystal structure of an affinity-matured Fab in complex with antigen. <em>J Mol Biol</em> 1999;293(4):865–881. (PDB 1CZ8)</li>
+<li>Davies &amp; Riechmann. Antibody VH domains as small recognition units. <em>Nat Biotechnol</em> 1995;13(5):475–479. (G44E·L45R·W47G 카멜화 원저)</li>
+<li>Riechmann. Rearrangement of the former VL interface in the solution structure of a camelised, single antibody VH domain. <em>J Mol Biol</em> 1996;259(5):957–969. (PDB 1VHP)</li>
+<li>Conrath <em>et al.</em> Antigen binding and solubility effects upon the veneering of a camel VHH in framework-2 to mimic a VH. <em>J Mol Biol</em> 2005;350(1):112–125.</li>
+<li>Markham. Brolucizumab: First Approval. <em>Drugs</em> 2019;79(18):1997–2000. (약 26 kDa scFv 몰수·제형 특성)</li>
 </ul>
 </div>
-</div>
+
 <div class="pager">
-<a href="05.html">← PD-L1 결합 나노바디의 에피토프 예측</a>
-<a href="07.html">CD19×CD3 이중항체의 링커 최적화 →</a>
+<a href="c02.html">← 챌린지 02 · 종 교차 결합 바인더 설계</a>
+<a href="c04.html">챌린지 04 · CD19×CD3 이중항체의 링커 최적화 →</a>
 </div>
-<footer class="site">CUBE 2027</footer>
+<footer class="site">CUBE 2027 · Curieus Biosimulation Exercise</footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/molstar@5.13.1/build/viewer/molstar.js"></script>
 <script>

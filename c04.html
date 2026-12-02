@@ -13,31 +13,35 @@
 <div class="wrap">
 <header class="site">
   <a class="home" href="index.html"><span class="brand">CUBE 2027</span></a>
-  <p>Curieus Biosimulation Exercise</p>
+  <p>Curieus Biosimulation Exercise · <a href="rules.html">제출물과 채점</a></p>
 </header>
-<div class="card" id="p07">
-<div class="hd"><span class="id">07</span><h3 class="ttl">CD19×CD3 이중항체의 링커 최적화</h3><span class="tag">챌린지 리그</span></div>
+<div class="card" id="c04">
+<div class="hd"><span class="id">챌린지 04</span><h3 class="ttl">CD19×CD3 이중항체의 링커 최적화</h3><span class="tag">대학생 이상 · 항체</span></div>
+<p class="poster-sub">포스터 주제: 이중항체 링커를 검증하기</p>
+
 <h4 class="sec">1. 문제 배경</h4>
 <div class="box"><ul>
 <li><strong>이중항체</strong>는 서로 다른 두 항원에 동시에 결합하는 항체입니다. <strong>T세포 인게이저</strong>는 한쪽 팔로 T세포의 <strong>CD3</strong>를, 다른 팔로 종양세포 표면 항원을 잡으며, 두 세포가 가까워지면 면역 시냅스가 형성되어 T세포가 종양세포를 공격합니다. 이 방식으로 승인된 첫 약물이 B세포 표면의 <strong>CD19</strong>를 표적으로 하는 <strong>블리나투모맙</strong>입니다.</li>
 <li>블리나투모맙은 <strong>탠덤 scFv</strong> 형식입니다. 항 CD19 scFv와 항 CD3 scFv가 단일 폴리펩타이드 <strong>504잔기</strong>로 이어져 있고, 각 scFv 안에서도 VH와 VL이 링커로 묶여 있습니다. 링커로는 글라이신과 세린의 반복 서열을 사용합니다.</li>
 <li><strong>링커 길이가 기능을 좌우</strong>합니다. 짧으면 같은 사슬 안의 VH와 VL이 짝을 이루지 못해 다른 사슬과 교차 결합하고 두 항원에 동시에 닿지 못합니다. 길면 배치가 흐트러지고 단백질 분해효소에 끊길 위험과 응집 위험이 올라갑니다. 적정 범위는 그 사이에 있습니다.</li>
 <li>이 과제에는 <strong>지정된 평가 지표가 없습니다</strong>. 유연한 링커는 구조 예측 신뢰도 지표가 낮게 나오는 구간이라 단일 지표로 품질을 가를 수 없으며, 무엇으로 측정할지 정하는 일 자체가 과제에 포함됩니다.</li>
-<li>본 과제에서는 블리나투모맙과 같은 링커 구성(scFv 내부 15잔기, scFv 사이 5잔기)으로 조립한 <strong>CD19&times;CD3 탠덤 scFv</strong>를 기준으로, 두 scFv 사이 링커의 길이와 서열을 최적화하고자 합니다.</li>
+<li>본 과제에서는 블리나투모맙과 같은 링커 구성(scFv 내부 15잔기, scFv 사이 5잔기)으로 조립한 <strong>CD19×CD3 탠덤 scFv</strong>를 기준으로, 두 scFv 사이 링커의 길이와 서열을 최적화하고자 합니다.</li>
 </ul></div>
-<figure class="mol"><div class="mol-view" data-pdb="1XIW"><p class="mol-note">1XIW 구조를 불러오는 중</p></div><figcaption>사람 CD3&epsilon;&delta; 이량체와 UCHT1 scFv의 복합체, 1.9 Å. <a href="https://www.rcsb.org/structure/1XIW" target="_blank" rel="noopener">RCSB 1XIW</a></figcaption></figure>
+
+<figure class="mol"><div class="mol-view" data-pdb="1XIW"><p class="mol-note">1XIW 구조를 불러오는 중</p></div><figcaption>사람 CD3εδ 이량체와 UCHT1 scFv의 복합체, 1.9 Å. <a href="https://www.rcsb.org/structure/1XIW" target="_blank" rel="noopener">RCSB 1XIW</a></figcaption></figure>
+
 <h4 class="sec">2. 과제 내용</h4>
 <div class="box"><ul>
-<li>이 포맷에서 링커를 평가할 지표를 정하고, 그 지표를 고른 이유를 제시하세요.</li>
-<li><strong>블리나투모맙</strong>의 링커를 그 지표로 먼저 평가해 기준선을 만드세요.</li>
-<li>두 scFv 사이 링커의 길이를 바꿔 가며 비교하세요. 양 극단을 포함하고, scFv 내부의 VH-VL 링커는 고정하세요.</li>
+<li>이 포맷에서 링커를 평가할 지표를 정하고, 그 지표를 고른 이유를 제시하세요. 지표에는 최소한 <strong>① 두 항원 동시 접근성(거리·배치 기하)</strong>과 <strong>② 안정성(응집·사슬 간 교차 결합·절단 민감도)</strong> 두 축이 모두 포함되어야 합니다.</li>
+<li><strong>블리나투모맙</strong> 구성의 기준 링커를 그 지표로 먼저 평가해 기준선을 만드세요.</li>
+<li>두 scFv 사이 링커의 길이를 바꿔 가며 비교하세요. 양 극단을 포함하고, scFv 내부의 VH–VL 링커는 고정하세요.</li>
 <li>최종 링커의 길이와 서열을 정하고, 두 항원에 동시에 접근 가능한 배치임을 제시하세요.</li>
 <li>응집과 단백질 분해 위험을 검토하세요.</li>
 </ul></div>
+
 <h4 class="sec">3. 핵심 분석 과제</h4>
-<ul><li>탠덤 scFv 포맷의 평가 지표 정의</li></ul>
 <div class="box"><ul>
-<li>지표 선정과 근거 제시</li>
+<li>탠덤 scFv 포맷의 평가 지표 정의 및 근거 제시</li>
 <li>기준 링커 평가와 기준선 작성</li>
 <li>링커 길이 변화에 따른 구조 비교</li>
 <li>두 항원 동시 접근 가능성 평가</li>
@@ -46,13 +50,15 @@
 <li>응집 위험 평가</li>
 <li>단백질 분해 민감 서열 검토</li>
 </ul></div>
+
 <h4 class="sec">4. 참고 데이터셋</h4>
 <div class="box"><ul>
-<li><strong>PDB 6AL5</strong> : CD19 세포외 도메인&ndash;B43 Fab 복합체, 3.0 Å</li>
-<li><strong>PDB 1XIW</strong> : 사람 CD3&epsilon;&delta; 이량체&ndash;UCHT1 scFv 복합체, 1.9 Å</li>
-<li><strong>기준 구조체</strong> : 항 CD19 scFv(B43, 6AL5 유래) &ndash; 링커 &ndash; 항 CD3 scFv(UCHT1, 1XIW 유래)를 이은 탠덤 scFv, 총 499잔기. scFv 내부 VH-VL 링커 15잔기 (G<sub>4</sub>S)<sub>3</sub>, 두 scFv 사이 링커 5잔기 G<sub>4</sub>S. 블리나투모맙과 같은 링커 구성입니다<br><a href="data/cd19xcd3-construct.fasta">FASTA</a></li>
+<li><strong>PDB 6AL5</strong> : CD19 세포외 도메인–B43 Fab 복합체, 3.0 Å</li>
+<li><strong>PDB 1XIW</strong> : 사람 CD3εδ 이량체–UCHT1 scFv 복합체, 1.9 Å</li>
+<li><strong>기준 구조체</strong> : 항 CD19 scFv(B43, 6AL5 유래) – 링커 – 항 CD3 scFv(UCHT1, 1XIW 유래)를 이은 탠덤 scFv, 총 499잔기. scFv 내부 VH–VL 링커 15잔기 (G<sub>4</sub>S)<sub>3</sub>, 두 scFv 사이 링커 5잔기 G<sub>4</sub>S. 블리나투모맙과 같은 링커 구성입니다<br><a href="data/cd19xcd3-construct.fasta">FASTA</a></li>
 </ul></div>
 <p class="refs">이 과제에 한해 플랫폼 밖 도구를 허용합니다. 사용한 도구와 설정을 전부 기재하세요.</p>
+
 <h4 class="sec">5. 추천 Biosimulation 도구</h4>
 <div class="tablewrap"><table><thead><tr><th class="nw">작업</th><th>모델</th></tr></thead><tbody>
 <tr><td class="nw">다중 사슬 코폴딩</td><td><code>boltz</code> · <code>chai</code> · <code>protenix</code> · <code>rf3</code> · <code>openfold3</code></td></tr>
@@ -66,33 +72,21 @@
 <tr><td class="nw">발현·코돈</td><td><code>expression_rescue</code> · <code>codon</code></td></tr>
 </tbody></table></div>
 <p class="refs">어느 모델을 쓸지 고르는 것이 과제에 포함됩니다. 목록에 없는 모델을 써도 되며, 선택과 배제의 이유를 보고서에 적습니다.</p>
+
 <h4 class="sec">참고문헌</h4>
 <ul class="refs">
-<li>Blinatumomab (MT103) 구성과 서열 : FDA 처방정보 및 해당 특허 서열 목록.</li>
-</ul>
-<div class="int-box">
-<h4><span class="tag int">비공개</span> 변별점</h4>
-<ul>
-<li>구조 예측 신뢰도 지표만으로 링커 품질을 판정했는가. 유연 영역에서 그 값이 낮은 것은 정상이다</li>
-<li>짧은 쪽 극단에서 사슬 간 교차 결합이 일어난다는 점을 포착했는가</li>
-<li>지표를 고른 이유를 적었는가</li>
-</ul>
-<h4><span class="tag int">비공개</span> 출제 전 확정</h4>
-<ul>
-<li>두 scFv 사이 링커를 5잔기로 확정했습니다. 출처에 25잔기라는 그림 설명도 있으나, 전체 504잔기에서 가변 도메인 4개(약 460잔기)를 빼면 링커 총량이 약 40~45잔기이므로 15 + 5 + 15 쪽이 맞습니다. 서열 목록으로 한 번 더 대조할 것.</li>
-<li>기준 구조체를 블리나투모맙 서열 대신 공개 구조에서 조립했습니다. 항 CD19는 6AL5의 B43 Fab에서 VH 124·VL 111을, 항 CD3는 1XIW의 UCHT1 scFv에서 VH 122·VL 107을 잘라 15-5-15 링커로 이었습니다. 총 499잔기입니다. 블리나투모맙 자체 서열은 KEGG에도 실려 있지 않고 특허·라벨에서 확보해야 하는데, 링커 구성만 같으면 과제가 성립하므로 공개 출처만으로 자족하게 했습니다.</li>
-<li>최종평가에서 가장 어려운 문제로 분류됐습니다. 포맷과 두 항원을 고정해 범위를 줄였습니다.</li>
-<li>외부 도구 허용은 제안자 의견을 반영한 것입니다.</li>
-<li>설계안을 실험으로 확인할지, 한다면 어떤 측정을 쓸지 정할 것</li>
-<li>아피셀에 제공하려던 분석 방식과 연결되는 주제이므로, 그 자료에서 지표 후보를 추려 심사 내부 자료에 둘 것</li>
+<li>Bargou <em>et al.</em> Tumor regression in cancer patients by very low doses of a T cell-engaging antibody. <em>Science</em> 2008;321(5891):974–977. (Blinatumomab MT103 원저)</li>
+<li>Arnett <em>et al.</em> Crystal structure of a human CD3-ε/δ dimer in complex with a UCHT1 single-chain antibody fragment. <em>Proc Natl Acad Sci USA</em> 2004;101(46):16268–16273. (PDB 1XIW)</li>
+<li>Teplyakov <em>et al.</em> Structural basis of CD19 binding by B43 antibody. <em>Sci Rep</em> 2018. (PDB 6AL5)</li>
+<li>U.S. FDA Prescribing Information: BLINCYTO (blinatumomab), 2014. (504잔기 탠덤 scFv 구성 참고)</li>
 </ul>
 </div>
-</div>
+
 <div class="pager">
-<a href="06.html">← VEGF 결합 단일 도메인 항체 설계</a>
-<a href="08.html">CURIEUS 문자 형상 단백질 설계 →</a>
+<a href="c03.html">← 챌린지 03 · VEGF 결합 단일 도메인 항체 설계</a>
+<a href="r01.html">루키 01 · HSP90α 결합 후보 선별 →</a>
 </div>
-<footer class="site">CUBE 2027</footer>
+<footer class="site">CUBE 2027 · Curieus Biosimulation Exercise</footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/molstar@5.13.1/build/viewer/molstar.js"></script>
 <script>

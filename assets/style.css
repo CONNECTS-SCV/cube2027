@@ -1,4 +1,3 @@
-
 :root {
   --bg: #ffffff; --fg: #16181d; --muted: #5d636e; --line: #e2e5ea;
   --line-strong: #c9cdd4; --accent: #1d4ed8; --code-bg: #f3f4f7; --mark: #8a4b00;
@@ -26,7 +25,7 @@ header.site p { margin: .35rem 0 0; color: var(--muted); font-size: .875rem; }
 h1.doc { font-family: var(--head); font-size: 1.875rem; font-weight: 600;
   line-height: 1.25; margin: 0 0 1.5rem; letter-spacing: -.02em; }
 h2 { font-family: var(--head); font-size: 1.25rem; font-weight: 600;
-  margin: 4rem 0 1rem; letter-spacing: -.01em; }
+  margin: 3.5rem 0 1rem; letter-spacing: -.01em; }
 h3 { font-size: .9375rem; font-weight: 600; margin: 2rem 0 .5rem; }
 .sec { font-size: 1rem; font-weight: 600; margin: 2rem 0 .6rem; color: var(--fg); }
 p { margin: 0 0 1rem; }
@@ -37,8 +36,15 @@ li { margin-bottom: .35rem; }
 strong { font-weight: 600; }
 code { font-family: var(--mono); font-size: .8125em; background: var(--code-bg);
   padding: .12em .35em; border-radius: 3px; }
+pre { font-family: var(--mono); font-size: .8125em; line-height: 1.6;
+  background: var(--code-bg); border: 1px solid var(--line); border-radius: 5px;
+  padding: .9rem 1.1rem; overflow-x: auto; margin: 0 0 1.25rem; }
+pre code { background: none; padding: 0; font-size: inherit; }
 .box { background: var(--code-bg); border-radius: 5px; padding: .9rem 1.1rem .9rem 0; margin: 0 0 1rem; }
 .box ul, .box ol { margin: 0; }
+.callout { border-left: 3px solid var(--accent); background: var(--code-bg);
+  border-radius: 0 5px 5px 0; padding: .85rem 1.1rem; margin: 1.25rem 0; font-size: .9375rem; }
+.callout p:last-child, .callout ul:last-child { margin-bottom: 0; }
 .tablewrap { overflow-x: auto; margin: 0 0 1.25rem; }
 table { border-collapse: collapse; width: 100%; font-size: .875rem; table-layout: auto; }
 th, td { border-bottom: 1px solid var(--line); padding: .5rem .625rem;
@@ -52,30 +58,29 @@ tbody tr:last-child td { border-bottom: none; }
 .refs li { margin-bottom: .25rem; }
 td.smi code { font-size: .6875rem; word-break: break-all; background: none; padding: 0; }
 .toc { margin: 0 0 1rem; padding: 0; list-style: none; }
-.toc .group { font-size: .75rem; letter-spacing: .06em; color: var(--muted);
-  margin: 1.75rem 0 .5rem; font-weight: 600; }
+.toc .group { font-size: .8125rem; letter-spacing: .04em; color: var(--fg);
+  margin: 2.25rem 0 .5rem; font-weight: 600; display: flex; align-items: baseline; gap: .6rem; }
+.toc .group span.sub { font-size: .75rem; font-weight: 400; color: var(--muted); }
 .toc .group:first-child { margin-top: 0; }
 .toc li.item { margin: 0; border-bottom: 1px solid var(--line); }
 .toc li.item a { display: flex; gap: .875rem; align-items: baseline;
-  padding: .7rem .25rem; color: inherit; border: none; }
+  padding: .75rem .25rem; color: inherit; border: none; }
 .toc li.item a:hover { background: var(--code-bg); }
 .toc .num { font-family: var(--mono); font-size: .8125rem; color: var(--muted);
-  min-width: 2rem; flex-shrink: 0; }
-.toc .name { font-weight: 500; flex: 1; }
+  min-width: 2.2rem; flex-shrink: 0; }
+.toc .title-col { flex: 1; display: flex; flex-direction: column; gap: .1rem; }
+.toc .name { font-weight: 500; }
+.toc .sub { font-size: .8125rem; color: var(--muted); }
 .toc .meta { font-size: .75rem; color: var(--muted); white-space: nowrap; }
-.card { margin-top: 4.5rem; }
+.card { margin-top: 3rem; }
 .card:first-of-type { margin-top: 2rem; }
-.card .hd { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem .75rem; margin-bottom: .75rem; }
+.card .hd { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem .75rem; margin-bottom: .5rem; }
 .card .id { font-family: var(--mono); font-size: .8125rem; color: var(--muted); }
-.card .ttl { font-family: var(--head); font-size: 1.3125rem; font-weight: 600;
+.card .ttl { font-family: var(--head); font-size: 1.375rem; font-weight: 600;
   letter-spacing: -.01em; margin: 0; }
+.card .poster-sub { font-size: .875rem; color: var(--muted); margin: 0 0 1.25rem; }
 .tag { display: inline-block; font-size: .6875rem; line-height: 1.6; letter-spacing: .04em;
   padding: .05rem .45rem; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--muted); }
-.tag.int { border-color: var(--mark); color: var(--mark); }
-.int-box { border: 1px dashed var(--line-strong); border-radius: 4px;
-  padding: .25rem 1.125rem 1rem; margin: 2rem 0 0; }
-.int-box h4 { font-size: .75rem; font-weight: 600; margin: 1.25rem 0 .5rem;
-  color: var(--muted); letter-spacing: .06em; }
 figure.mol { margin: 1.5rem 0; }
 .mol-view { position: relative; width: 100%; height: 340px; overflow: hidden;
   display: flex; align-items: center; justify-content: center;

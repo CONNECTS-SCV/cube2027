@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HSP90&#945; 결합 후보 선별 · CUBE 2027</title>
+<title>HSP90α 결합 후보 선별 · CUBE 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -13,10 +13,12 @@
 <div class="wrap">
 <header class="site">
   <a class="home" href="index.html"><span class="brand">CUBE 2027</span></a>
-  <p>Curieus Biosimulation Exercise</p>
+  <p>Curieus Biosimulation Exercise · <a href="rules.html">제출물과 채점</a></p>
 </header>
-<div class="card" id="p01">
-<div class="hd"><span class="id">01</span><h3 class="ttl">HSP90&#945; 결합 후보 선별</h3><span class="tag">루키 리그</span></div>
+<div class="card" id="r01">
+<div class="hd"><span class="id">루키 01</span><h3 class="ttl">HSP90&#945; 결합 후보 선별</h3><span class="tag">고등학생 이하 · 소분자</span></div>
+<p class="poster-sub">포스터 주제: 종양 단백질에 결합하는 약물 후보 고르기</p>
+
 <h4 class="sec">1. 문제 배경</h4>
 <div class="box"><ul>
 <li><strong>HSP90</strong>은 다른 단백질이 제 모양을 잡도록 돕는 샤페론이며, 증식이 빠르고 불안정한 단백질을 많이 만들어 내는 암세포가 특히 크게 의존합니다.</li>
@@ -26,7 +28,9 @@
 <li>실제 연구에서는 화합물 전부를 시험하지 않습니다. 시약 비용과 어세이 일정 때문에 몇 종만 먼저 선택해 결과를 본 뒤 다음 라운드를 정합니다.</li>
 <li>본 과제에서는 <strong>2VCI 구조(HSP90&#945; N말단–AUY922 공결정)</strong>를 기준으로, 구매 가능한 <strong>후보 20종</strong> 가운데 실험할 3종을 선별하고자 합니다.</li>
 </ul></div>
+
 <figure class="mol"><div class="mol-view" data-pdb="2VCI"><p class="mol-note">2VCI 구조를 불러오는 중</p></div><figcaption>HSP90&#945; N말단 도메인과 4,5-디아릴이속사졸 저해제의 공결정, 2.0 Å. <a href="https://www.rcsb.org/structure/2VCI" target="_blank" rel="noopener">RCSB 2VCI</a></figcaption></figure>
+
 <h4 class="sec">2. 과제 내용</h4>
 <div class="box"><ul>
 <li><strong>2VCI</strong> 구조를 참고하여 HSP90&#945;의 ATP 포켓을 정의하세요.</li>
@@ -34,9 +38,10 @@
 <li>후보 20종을 동일한 포켓 정의와 동일한 설정으로 평가하세요.</li>
 <li>실험할 3종을 선정하고 실험 순서를 정하세요. 선정 근거는 점수 하나가 아니라 포켓과의 접촉 양상으로 제시하세요.</li>
 </ul></div>
+
 <h4 class="sec">3. 핵심 분석 과제</h4>
-<ul><li>2VCI 기반 HSP90&#945; ATP 포켓 및 Asp93 위치 확인</li></ul>
 <div class="box"><ul>
+<li>2VCI 기반 HSP90&#945; ATP 포켓 및 Asp93 위치 확인</li>
 <li>기준 리간드 재도킹과 공결정 자세 비교</li>
 <li>후보 20종의 동일 조건 도킹</li>
 <li>후보별 Asp93 접촉 여부 평가</li>
@@ -44,13 +49,15 @@
 <li>선정 3종의 결합 양상 비교</li>
 <li>실험 순서 결정과 근거 제시</li>
 </ul></div>
+
 <h4 class="sec">4. 참고 데이터셋</h4>
 <div class="box"><ul>
 <li><strong>PDB 2VCI</strong> : HSP90&#945; N말단 도메인–4,5-디아릴이속사졸 공결정, X선 2.0 Å</li>
-<li><strong>D3R 2015</strong> : 공개 HSP90 구조와 활성 순위 세트, 방법 점검용</li>
+<li><strong>D3R Grand Challenge 2015</strong> : 공개 HSP90 구조·활성 순위 벤치마크 세트 (방법 점검용, <a href="https://drugdesigndata.org/about/grand-challenge" target="_blank" rel="noopener">D3R Archive</a>)</li>
 <li><strong>후보 20종</strong> : 아래 표. <a href="data/hsp90-candidates.csv">CSV</a> · <a href="data/hsp90-candidates.sdf">SDF</a>로도 제공합니다</li>
 </ul></div>
-<p class="refs">후보 20종입니다. 모두 ChEMBL에 등재되어 있고, 사람 HSP90&#945; 타깃에 활성 측정 기록이 없는 것만 골랐습니다. 목록은 <a href="data/hsp90-candidates.csv">CSV</a>로도 내려받을 수 있습니다.</p>
+<p class="refs">후보 20종입니다. 모두 ChEMBL에 등재되어 있고, 사람 HSP90&#945; 타깃에 활성 측정 기록이 없는 것만 골랐습니다.</p>
+
 <div class="tablewrap"><table><thead><tr><th class="nw">번호</th><th class="nw">ChEMBL ID</th><th>SMILES</th><th class="nw">분자량</th></tr></thead><tbody>
 <tr><td class="nw">01</td><td class="nw"><a href="https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL98896/" target="_blank" rel="noopener">CHEMBL98896</a></td><td class="smi"><code>c1ccc(-c2cnc(Nc3cnccn3)s2)cc1</code></td><td class="nw">254.3</td></tr>
 <tr><td class="nw">02</td><td class="nw"><a href="https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL5206142/" target="_blank" rel="noopener">CHEMBL5206142</a></td><td class="smi"><code>CCNC(=O)c1noc(-c2cc(-c3ccc(C(C)C)cc3)c(O)cc2O)c1-c1ccc(CN2CCOCC2)cc1</code></td><td class="nw">541.6</td></tr>
@@ -73,6 +80,7 @@
 <tr><td class="nw">19</td><td class="nw"><a href="https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL69638/" target="_blank" rel="noopener">CHEMBL69638</a></td><td class="smi"><code>Nc1ncnc2c1c(-c1cccc(Oc3ccccc3)c1)cn2C1CCCC1</code></td><td class="nw">370.5</td></tr>
 <tr><td class="nw">20</td><td class="nw"><a href="https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL5188251/" target="_blank" rel="noopener">CHEMBL5188251</a></td><td class="smi"><code>CCNC(=O)c1noc(-c2cc(-c3ccc(CC)cc3)c(O)cc2O)c1-c1ccc(CN2CCOCC2)cc1</code></td><td class="nw">527.6</td></tr>
 </tbody></table></div>
+
 <h4 class="sec">5. 추천 Biosimulation 도구</h4>
 <div class="tablewrap"><table><thead><tr><th class="nw">작업</th><th>모델</th></tr></thead><tbody>
 <tr><td class="nw">구조 전처리</td><td><code>fixpdb</code></td></tr>
@@ -85,35 +93,19 @@
 <tr><td class="nw">ADMET·독성 예측</td><td><code>admet-ai</code> · <code>herg</code> · <code>dilipred</code> · <code>structoxnet</code></td></tr>
 </tbody></table></div>
 <p class="refs">어느 모델을 쓸지 고르는 것이 과제에 포함됩니다. 목록에 없는 모델을 써도 되며, 선택과 배제의 이유를 보고서에 적습니다.</p>
+
 <h4 class="sec">참고문헌</h4>
 <ul class="refs">
-<li>Brough et al. 4,5-Diarylisoxazole Hsp90 chaperone inhibitors: potential therapeutic agents for the treatment of cancer. <em>J Med Chem</em> 2008. (2VCI 원저)</li>
-</ul>
-<div class="int-box">
-<h4><span class="tag int">비공개</span> 변별점</h4>
-<ul>
-<li>기준 리간드 재도킹을 건너뛰고 바로 20종을 돌렸는가</li>
-<li>점수 순위만으로 3종을 골랐는가, 접촉 양상을 근거로 들었는가</li>
-<li>20종에 서로 다른 포켓 정의나 설정을 섞어 썼는가</li>
-</ul>
-<h4><span class="tag int">비공개</span> 출제 전 확정</h4>
-<ul>
-<li>후보 20종을 ChEMBL에서 선별해 수록했습니다. 사람 HSP90&#945; 타깃에 활성 측정 기록이 있는 분자 16,585개를 먼저 모아 전부 걸러냈습니다. 기준 리간드 AUY922 자신(루미네스핍 메실산염)도 제외했습니다.</li>
-<li>구성은 레조르시놀-이속사졸 유사체 10, 퓨린계 1, 무관 화합물 9이며 번호는 무작위로 섞어 군이 드러나지 않게 했습니다. 섞는 순서는 고정 시드라 다시 빌드해도 같습니다.</li>
-<li>검색과 LLM을 허용하므로 활성 기록이 있는 화합물을 섞으면 답이 그대로 조회됩니다. 내부 정답은 두지 않고 채점은 과정만 봅니다.</li>
-<li>유사체의 공개 활성 자료를 근거로 든 제출물은 감점하지 않습니다. 구조-활성 관계를 끌어온 것이므로 설계 논리 30점에 해당합니다.</li>
-<li>CSV와 SDF를 모두 배포합니다. SDF는 RDKit ETKDGv3로 3D 좌표를 만들고 MMFF로 최적화했으며, 20종 전부 생성에 성공했습니다. SMILES에서 다시 계산한 분자량이 ChEMBL 값과 모두 일치합니다.</li>
-<li>20종을 실제로 도킹에 통과시켜 실패가 없는지 확인할 것. 구조 생성 단계는 통과했으므로 남은 것은 도킹 자체입니다.</li>
-<li>도킹 모델 2종으로 돌려 상위 3종이 갈리는지 확인. 갈리지 않으면 후보 구성 교체</li>
-<li>ADMET를 가산점으로 둘지, 가산 상한을 몇 점으로 둘지</li>
+<li>Brough <em>et al.</em> 4,5-Diarylisoxazole Hsp90 chaperone inhibitors: potential therapeutic agents for the treatment of cancer. <em>J Med Chem</em> 2008;51(2):196–218. (PDB 2VCI 원저)</li>
+<li>Gathiaka <em>et al.</em> D3R grand challenge 2015: Evaluation of protein-ligand pose and affinity predictions. <em>J Comput Aided Mol Des</em> 2016;30(9):651–668. (HSP90 도킹 벤치마크 참고)</li>
 </ul>
 </div>
-</div>
+
 <div class="pager">
-<span></span>
-<a href="02.html">TEAD1·2 선택적 소분자 설계 →</a>
+<a href="c04.html">← 챌린지 04 · CD19×CD3 이중항체의 링커 최적화</a>
+<a href="r02.html">루키 02 · FGF2의 열안정성 개선 →</a>
 </div>
-<footer class="site">CUBE 2027</footer>
+<footer class="site">CUBE 2027 · Curieus Biosimulation Exercise</footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/molstar@5.13.1/build/viewer/molstar.js"></script>
 <script>

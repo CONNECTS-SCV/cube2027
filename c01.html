@@ -13,10 +13,12 @@
 <div class="wrap">
 <header class="site">
   <a class="home" href="index.html"><span class="brand">CUBE 2027</span></a>
-  <p>Curieus Biosimulation Exercise</p>
+  <p>Curieus Biosimulation Exercise · <a href="rules.html">제출물과 채점</a></p>
 </header>
-<div class="card" id="p02">
-<div class="hd"><span class="id">02</span><h3 class="ttl">TEAD1·2 선택적 소분자 설계</h3><span class="tag">챌린지 리그</span></div>
+<div class="card" id="c01">
+<div class="hd"><span class="id">챌린지 01</span><h3 class="ttl">TEAD1·2 선택적 소분자 설계</h3><span class="tag">대학생 이상 · 소분자</span></div>
+<p class="poster-sub">포스터 주제: 선택성을 갖는 약물 설계하기</p>
+
 <h4 class="sec">1. 문제 배경</h4>
 <div class="box"><ul>
 <li><strong>TEAD</strong>는 Hippo 신호전달 경로의 맨 아래에 놓인 전사인자로, 혼자서는 전사를 일으키지 못하고 <strong>YAP 또는 TAZ</strong>와 복합체를 이뤄야 세포 증식 유전자를 발현시킵니다. Hippo 경로가 망가진 암세포에서는 YAP·TAZ가 핵에 쌓여 이 복합체가 계속 작동하므로, 복합체의 한쪽인 TEAD를 막는 접근이 가장 많이 시도되고 있습니다.</li>
@@ -27,18 +29,21 @@
 <li>네 아형을 한꺼번에 저해하면 종양에서 원하는 효과와 정상 조직에서 원치 않는 영향이 함께 따라옵니다. 아형을 골라 막으려는 시도가 이어지는 이유이며, <strong>TEAD1·3만 선택적으로 저해</strong>하고 TEAD2·4는 건드리지 않는 공유결합형 저해제가 보고된 바 있습니다.</li>
 <li>본 과제에서는 <strong>기준 물질 LC-TD-05</strong>에서 출발해, TEAD1·2 활성은 유지하면서 TEAD4 활성만 낮추는 유사체 1종을 설계하고자 합니다. LC-TD-05는 간세포암을 겨냥한 최적화 연구에서 보고된 비공유결합형 부분 저해제로, TEAD1·2·4에 100 nM 안팎의 활성을 보이고 TEAD3에서만 활성이 낮습니다.</li>
 </ul></div>
+
 <figure class="mol"><div class="mol-view" data-pdb="8CUH"><p class="mol-note">8CUH 구조를 불러오는 중</p></div><figcaption>사람 TEAD2와 저해제 TM2의 공결정, 2.4 Å. 중앙 포켓과 그 옆 서브포켓을 봅니다. <a href="https://www.rcsb.org/structure/8CUH" target="_blank" rel="noopener">RCSB 8CUH</a></figcaption></figure>
+
 <h4 class="sec">2. 과제 내용</h4>
 <div class="box"><ul>
 <li>TEAD1~4의 중앙 지질 포켓을 정렬하고, 포켓 벽 잔기가 어디서 달라지는지 정리하세요.</li>
 <li><strong>LC-TD-05</strong>를 네 아형 포켓에 동일한 설정으로 배치하고 접촉 양상을 비교해 기준선을 만드세요.</li>
-<li>치환 2개 이하로 유사체 1종을 제안하세요. TEAD1·2 활성은 유지하고, TEAD4 활성은 낮추며, TEAD3의 낮은 활성은 그대로 유지하는 것이 목표입니다.</li>
+<li>모핵을 유지한 상태에서 <strong>치환 2개 이하</strong>(서로 다른 2개 위치 이하의 작용기·R-group 변형)로 유사체 1종을 제안하세요. TEAD1·2 활성은 유지하고, TEAD4 활성은 낮추며, TEAD3의 낮은 활성은 그대로 유지하는 것이 목표입니다.</li>
 <li>제안한 치환이 네 아형에서 각각 무엇을 바꾸는지 설명하고, 그 예상이 빗나갈 조건을 함께 제시하세요.</li>
 <li>제안 유사체의 합성 경로 1안을 제시하세요.</li>
 </ul></div>
+
 <h4 class="sec">3. 핵심 분석 과제</h4>
-<ul><li>TEAD1/2/3/4 중앙 포켓의 구조 정렬과 차이 특정</li></ul>
 <div class="box"><ul>
+<li>TEAD1/2/3/4 중앙 포켓의 구조 정렬과 차이 특정</li>
 <li>아형별 포켓 벽 잔기 비교</li>
 <li>기준 물질 LC-TD-05의 네 아형 동일 조건 배치</li>
 <li>아형별 접촉 양상 비교와 기준선 작성</li>
@@ -47,16 +52,18 @@
 <li>아형별 활성 변화 방향 예측과 반례 제시</li>
 <li>합성 경로 탐색</li>
 </ul></div>
+
 <h4 class="sec">4. 참고 데이터셋</h4>
 <div class="box"><ul>
-<li><strong>PDB 8Q68</strong> : TEAD1-YBD&ndash;SWTX-143 복합체, 1.58 Å. 비가역 결합</li>
-<li><strong>PDB 7CMM</strong> : TEAD1-YBD&ndash;K-975 복합체, 3.5 Å. K-975가 Cys359와 공유결합하는 모습. 해상도가 낮아 포켓 비교보다 결합 양식 참고용</li>
+<li><strong>PDB 8Q68</strong> : TEAD1-YBD–SWTX-143 복합체, 1.58 Å. 비가역 결합</li>
+<li><strong>PDB 7CMM</strong> : TEAD1-YBD–K-975 복합체, 3.5 Å. K-975가 Cys359와 공유결합하는 모습 (결합 양식 참고용)</li>
 <li><strong>PDB 8CUH</strong> : 사람 TEAD2–TM2 복합체, 2.4 Å. 가역 결합</li>
 <li><strong>PDB 7CNL</strong> : TEAD3–VT105 복합체, 2.6 Å</li>
 <li><strong>PDB 8CAA</strong> : TEAD4–YTP-13 복합체, 2.0 Å</li>
 <li><strong>기준 물질 LC-TD-05</strong> : TEAD1 116.6 ± 21.7 nM, TEAD2 168.7 ± 17.1 nM, TEAD4 68.3 ± 18.2 nM, TEAD3 저활성</li>
 </ul></div>
 <p class="refs">아형별 포켓 비교에는 8Q68(1.58 Å) · 8CUH(2.4 Å) · 7CNL(2.6 Å) · 8CAA(2.0 Å)를 씁니다. 결합한 리간드가 서로 다르므로 전처리를 통일하고 그 방식을 적으세요.</p>
+
 <h4 class="sec">5. 추천 Biosimulation 도구</h4>
 <div class="tablewrap"><table><thead><tr><th class="nw">작업</th><th>모델</th></tr></thead><tbody>
 <tr><td class="nw">단백질-리간드 코폴딩</td><td><code>boltz</code> · <code>chai</code> · <code>protenix</code> · <code>openfold3</code></td></tr>
@@ -69,33 +76,22 @@
 <tr><td class="nw">ADMET·독성 예측</td><td><code>admet-ai</code> · <code>herg</code> · <code>dilipred</code></td></tr>
 </tbody></table></div>
 <p class="refs">어느 모델을 쓸지 고르는 것이 과제에 포함됩니다. 목록에 없는 모델을 써도 되며, 선택과 배제의 이유를 보고서에 적습니다.</p>
+
 <h4 class="sec">참고문헌</h4>
 <ul class="refs">
-<li>Discovery and optimization of novel TEAD inhibitors for in vivo investigation against hepatocellular carcinoma. <em>Eur J Med Chem</em>, PMID 42068639. (LC-TD-05 원저)</li>
-<li>Kaneda et al. The novel potent TEAD inhibitor K-975 inhibits YAP1/TAZ-TEAD protein-protein interactions. <em>Am J Cancer Res</em> 2020. (7CMM)</li>
-<li>Discovery of a new class of reversible TEA-domain transcription factor inhibitors with a novel binding mode. <em>eLife</em> 2022. (8CUH)</li>
-<li>Small molecule inhibitors of TEAD auto-palmitoylation selectively inhibit proliferation and tumor growth of NF2-deficient mesothelioma. <em>Mol Cancer Ther</em> 2021. (7CNL)</li>
-<li>Crystal structure of TEAD1-YBD in complex with irreversible compound SWTX-143. <em>Mol Cancer Ther</em> 2024. (8Q68)</li>
-</ul>
-<div class="int-box">
-<h4><span class="tag int">비공개</span> 변별점</h4>
-<ul>
-<li>도킹 점수 차이만으로 아형 선택성을 판정했는가. 아형 간 점수 차는 모델 분해능보다 작은 경우가 많다</li>
-<li>결합 리간드가 서로 다른 네 구조를 그대로 비교했는가, 전처리를 통일했는가</li>
-</ul>
-<h4><span class="tag int">비공개</span> 출제 전 확정</h4>
-<ul>
-<li>치환 개수 상한을 2개로 둔 것은 합성 부담 때문입니다. 상한을 유지할지 재검토할 것</li>
-<li>아형별 활성 확인 방법을 정할 것. 네 아형 리포터 어세이가 후보</li>
-<li>TEAD1 구조를 7CMM(3.5 Å)에서 8Q68(1.58 Å, SWTX-143 비가역 저해제, Mol Cancer Ther 2024)로 교체했습니다. 7CMM은 K-975의 Cys359 공유결합을 보여 주는 참고 구조로만 남겼습니다. 이제 네 구조의 해상도가 1.58~2.6 Å입니다.</li>
+<li>Discovery and optimization of novel TEAD inhibitors for in vivo investigation against hepatocellular carcinoma. <em>Eur J Med Chem</em>. (LC-TD-05 원저)</li>
+<li>Kaneda <em>et al.</em> The novel potent TEAD inhibitor K-975 inhibits YAP1/TAZ-TEAD protein-protein interactions. <em>Am J Cancer Res</em> 2020;10(12):4399–4415. (PDB 7CMM)</li>
+<li>Hu <em>et al.</em> Discovery of a new class of reversible TEA-domain transcription factor inhibitors with a novel binding mode. <em>eLife</em> 2022;11:e78810. (PDB 8CUH)</li>
+<li>Tang <em>et al.</em> Small molecule inhibitors of TEAD auto-palmitoylation selectively inhibit proliferation and tumor growth of NF2-deficient mesothelioma. <em>Mol Cancer Ther</em> 2021;20(6):986–998. (PDB 7CNL)</li>
+<li>Crystal structure of TEAD1-YBD in complex with irreversible compound SWTX-143. <em>Mol Cancer Ther</em> 2024. (PDB 8Q68)</li>
 </ul>
 </div>
-</div>
+
 <div class="pager">
-<a href="01.html">← HSP90&#945; 결합 후보 선별</a>
-<a href="03.html">FGF2의 열안정성 개선 →</a>
+<span></span>
+<a href="c02.html">챌린지 02 · 종 교차 결합 바인더 설계 →</a>
 </div>
-<footer class="site">CUBE 2027</footer>
+<footer class="site">CUBE 2027 · Curieus Biosimulation Exercise</footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/molstar@5.13.1/build/viewer/molstar.js"></script>
 <script>

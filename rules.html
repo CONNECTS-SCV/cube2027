@@ -17,27 +17,38 @@
 </header>
 
 <h1 class="doc">제출물과 채점</h1>
-<p class="lead">전 문제 공통으로 적용합니다.</p>
+<p class="lead">전 문제 공통으로 적용합니다. · <a href="index.html">문제 목록으로</a></p>
 
 <h2>공통 산출물</h2>
 <p>정답과 대조하지 않고 채점합니다. 결론만 받으면 과정을 볼 방법이 없으므로,
 결론에 이르는 중간 상태를 산출물로 받습니다. 아래 다섯은 전 문제에 공통으로 제출하며,
-문제별로 무엇을 더 내는지는 각 문제의 “핵심 분석 과제”에 있습니다.</p>
+문제별로 무엇을 더 내는지는 각 문제의 &ldquo;3. 핵심 분석 과제&rdquo;에 있습니다.</p>
 <div class="tablewrap">
 <table>
 <thead><tr><th class="nw">산출물</th><th>형태</th></tr></thead>
 <tbody>
-<tr><td class="nw"><strong>1. 축소 단계표</strong></td><td>행은 후보, 열은 단계. 각 칸에 그 단계에서 본 값과 버린 이유</td></tr>
+<tr><td class="nw"><strong>1. 축소 단계표</strong></td><td>행은 후보, 열은 단계. 각 칸에 그 단계에서 본 값과 버린 이유 (<code>funnel.csv</code> 권장)</td></tr>
 <tr><td class="nw"><strong>2. 최종안</strong></td><td>후보별 한 문단. 남긴 이유를 구조에 연결</td></tr>
 <tr><td class="nw"><strong>3. 대안 기록</strong></td><td>끝까지 경합한 2건. 무엇이 달랐다면 뒤집혔을지</td></tr>
 <tr><td class="nw"><strong>4. 예측과 철회 조건</strong></td><td>후속 실험에서 예상하는 결과. 어떤 결과가 나오면 설명을 수정할지</td></tr>
-<tr><td class="nw"><strong>5. 재현 정보</strong></td><td>입력 파일, 모델, 설정값, 실패한 실행</td></tr>
+<tr><td class="nw"><strong>5. 재현 정보</strong></td><td>입력 파일, 모델, 설정값(시드 포함), 실패한 실행</td></tr>
 </tbody>
 </table>
 </div>
 
+<h3>권장 제출 폴더 구조 및 축소 단계표 예시</h3>
+<pre><code>submission_&lt;팀명&gt;_&lt;과제코드&gt;/
+├── report.pdf          # 최종 보고서 (공통 산출물 2~4 및 핵심 분석 과제 포함)
+├── funnel.csv          # 1. 축소 단계표
+├── structures/         # 최종안 및 대안 구조 파일 (.pdb / .cif)
+└── configs/            # 5. 재현 정보 (입력 FASTA/SMILES, 모델 설정 JSON, 실행 로그)</code></pre>
+<pre><code>candidate_id,step1_metric,step1_pass,step2_metric,step2_pass,dropped_reason
+cand_01,"ipTM=0.82",Y,"SC_RMSD=0.95A",Y,"최종 선정"
+cand_02,"ipTM=0.79",Y,"SC_RMSD=2.84A",N,"마우스 변이 잔기와 충돌해 교차 결합 실패"</code></pre>
+<p class="refs">※ <strong>루키 04 (CURIEUS 문자 형상 단백질 설계)</strong>는 복합체 조립 특성상 글자별 획·사슬 분해표와 접합부(Interface) 명세표를 보고서에 함께 포함해야 합니다. 자세한 서식은 <a href="r04.html">루키 04 페이지</a>를 참고하세요.</p>
+
 <h2>제출 단계</h2>
-<p>대부분의 문제는 마감일에 한 번 제출합니다. <strong>04번만 두 단계로 받습니다.</strong>
+<p>대부분의 문제는 마감일에 한 번 제출합니다. <strong>챌린지 02 (종 교차 결합 바인더 설계)만 두 단계로 받습니다.</strong>
 설계를 시작하기 전에 바인더를 어느 면에 붙일지와 그 근거를 먼저 제출하고, 그 뒤에 설계 결과를 제출합니다.
 1차 제출 이후에는 가설을 바꿀 수 없습니다.</p>
 <p>가설과 결과가 어긋나도 감점하지 않습니다. 어긋난 이유를 설명하면 됩니다.
@@ -78,8 +89,7 @@
 <li>플랫폼 밖 도구의 허용 여부는 문제마다 다릅니다. 해당 문제의 참고 데이터셋에 명시합니다.</li>
 </ul>
 
-<footer class="site">CUBE 2027</footer>
+<footer class="site">CUBE 2027 · Curieus Biosimulation Exercise</footer>
 </div>
-
 </body>
 </html>
