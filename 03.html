@@ -19,38 +19,29 @@
 <div class="hd"><span class="id">03</span><h3 class="ttl">FGF2의 열안정성 개선</h3><span class="tag">루키 리그</span></div>
 <h4 class="sec">1. 문제 배경</h4>
 <div class="box"><ul>
-<li><strong>FGF2</strong>는 154개 아미노산으로 이루어진 성장인자로, 세포 표면의 수용체 <strong>FGFR</strong>과 <strong>헤파란황산</strong>이 함께 복합체를 이뤄야 신호가 전달됩니다.</li>
-<li>줄기세포 배양 배지의 필수 첨가제이며, iPSC를 미분화 상태로 유지하는 데 쓰입니다.</li>
-<li>FGF2는 <strong>37도에서 빠르게 활성을 잃습니다</strong>. 야생형의 기능적 반감기가 몇 시간 수준으로 보고되어 배지를 매일 교체하거나 과량을 투입해야 하며, 이는 배양 비용과 재현성에 그대로 반영됩니다.</li>
-<li>아미노산 치환으로 안정성을 올릴 수 있습니다. 코어의 빈 공간을 메우거나, 표면에 염다리를 만들거나, 유연한 고리를 고정하는 방식입니다.</li>
-<li>이미 공학적으로 안정화된 FGF2가 상용화되어 있습니다. <strong>FGF2-STAB</strong>은 아홉 군데를 치환한 변이체로 <strong>변성 온도가 최대 19도</strong> 올라갔다고 보고되었습니다. 37도 기능적 반감기는 출처에 따라 10시간대에서 20일 이상까지 폭이 크므로, 수치를 인용할 때는 출처를 함께 밝혀야 합니다.</li>
-<li>치환한 자리가 기능에 쓰이던 자리일 수 있습니다. FGF2는 <strong>FGFR과 헤파린에 각각 다른 면으로 결합</strong>하므로, 안정성만 올리고 결합면을 건드리면 배지 첨가제로서의 값어치가 없어집니다.</li>
-<li>본 과제에서는 <strong>1BFF(FGF2 단독)와 1EV2(FGF2–FGFR 복합체)</strong>를 기준으로, 열안정성을 올리면서 FGFR 결합과 세포 활성은 유지하는 변이체 1종을 설계하고자 합니다.</li>
+<li><strong>FGF2</strong>는 154개 아미노산으로 이루어진 성장인자로, 줄기세포의 미분화 상태를 유지하기 위한 배양 배지 첨가제입니다. 세포는 일반적으로 37도 인큐베이터에서 배양하지만, FGF2는 이 온도에서 안정성이 떨어집니다. 따라서 <strong>37도 배지에서도 오랫동안 안정성을 유지하는 FGF2를 개발하는 것은 산업적으로 중요한 과제입니다.</strong></li>
+<li>사실 이미 공학적으로 안정화된 FGF2 돌연변이인 <strong>FGF2-STAB</strong>이 상용화되어 있습니다. FGF2-STAB은 아홉 군데를 치환한 변이체로 <strong>변성 온도가 최대 19도</strong> 올라갔다고 보고되었습니다.</li>
+<li>FGF2는 생물학적으로 Heparin, FGFR과 결합하여 복합체를 형성하는데, 열안정성을 높이는 engineering 과정에서 heparin, FGFR binding affinity와 thermostability 간의 <strong>trade-off가 발생할 수 있습니다.</strong></li>
+<li>이번 문제에서는 <strong>열안정성을 높이면서 동시에 FGFR과의 binding affinity를 유지</strong>하도록 FGF2를 engineering하고, <strong>Heparin과의 결합 친화도는 어떻게 달라질지 예상</strong>해보는 과제입니다.</li>
 </ul></div>
 <figure class="mol"><div class="mol-view" data-pdb="1EV2"><p class="mol-note">1EV2 구조를 불러오는 중</p></div><figcaption>FGF2와 FGF 수용체 세포외 리간드 결합 도메인의 복합체, 2.2 Å. <a href="https://www.rcsb.org/structure/1EV2" target="_blank" rel="noopener">RCSB 1EV2</a></figcaption></figure>
-<h4 class="sec">2. 과제 내용</h4>
-<div class="box"><ul>
-<li>변이를 생성할 모델을 선택하세요. 어느 모델을 쓸지 정하는 것이 과제에 포함됩니다.</li>
-<li>변이를 생성하고 후보를 좁히세요. 생성에 사용한 모델과 평가에 사용한 모델을 각각 밝히세요.</li>
-<li>열안정성, FGFR 결합, 세포 활성 세 가지를 각각 무엇으로 측정할지 정하고 그 이유를 제시하세요.</li>
-<li>야생형 FGF2와 <strong>FGF2-STAB</strong>을 같은 방법으로 평가해 기준선을 만드세요.</li>
-<li>최종 변이체 1종을 제안하고, FGF2-STAB과 무엇이 같고 무엇이 다른지 설명하세요.</li>
-</ul></div>
-<h4 class="sec">3. 핵심 분석 과제</h4>
-<ul><li>1BFF·1EV2·1FQ9 기반 FGF2의 기능면 특정</li></ul>
-<div class="box"><ul>
-<li>FGFR 접촉면 잔기 목록 작성</li>
-<li>헤파린 결합면 잔기 목록 작성</li>
-<li>변이 설계 모델 선택과 배제 근거 정리</li>
-<li>변이 생성과 1차 필터링</li>
-<li>후보 평가와 순위 결정</li>
-<li>치환 위치 분류 — 코어, 표면, FGFR 접촉면, 헤파린 결합면</li>
-<li>조합 변이의 가산성 검토</li>
-<li>FGF2-STAB과의 치환 위치 비교</li>
-</ul></div>
+<h4 class="sec">2. 핵심 분석 과제 (주안점)</h4>
+<div class="box"><ol>
+<li><strong>열안정성(thermostability) 증가</strong></li>
+<li><strong>FGFR과의 결합 친화도(binding affinity) 유지</strong></li>
+<li><strong>헤파린과의 결합 친화도(binding affinity) 변화 예측</strong></li>
+</ol></div>
+<h4 class="sec">3. 과제 내용</h4>
+<div class="box"><ol>
+<li>설계 방법을 선택하세요. 설계 방법은 point mutation부터 motif scaffolding을 통한 de novo design까지 자유롭게 디자인해보세요.</li>
+<li>설계 후보를 생성하세요.</li>
+<li>후보 중에 열안정성을 높이며, FGFR 결합 친화도가 유지될 가능성이 높은 우선순위 후보군을 선별하세요. 헤파린과의 결합 친화도는 어떻게 달라질지 예측하세요.</li>
+<li>선별한 후보군을 WT FGF-2와 알려진 돌연변이인 <strong>FGF2-STAB</strong>과 비교하세요.</li>
+</ol></div>
 <h4 class="sec">4. 참고 데이터셋</h4>
 <div class="box"><ul>
 <li><strong>PDB 1BFF</strong> : 사람 FGF2 154잔기 형태, 단독, 2.0 Å</li>
+<li><strong><a href="https://www.rcsb.org/structure/1BFC" target="_blank" rel="noopener">PDB 1BFC</a></strong> : FGF2 단량체–헤파린 6당 복합체, 2.2 Å. FGFR 없는 상태의 헤파린 결합면 확인용</li>
 <li><strong>PDB 1EV2</strong> : FGF2–FGFR 세포외 리간드 결합 도메인 복합체, 2.2 Å</li>
 <li><strong>PDB 1FQ9</strong> : FGF2–FGFR1–헤파린 삼원 복합체, 3.0 Å. 헤파린 결합면 확인용</li>
 <li><strong>FGF2-STAB</strong> : 상용 안정화 변이체. 9개 치환 위치와 변성 온도 상승폭(최대 +19 ℃) 제공</li>
@@ -79,16 +70,18 @@
 <div class="int-box">
 <h4><span class="tag int">비공개</span> 변별점</h4>
 <ul>
-<li>변이를 생성한 모델의 점수로 그 변이를 다시 줄 세웠는가. 자기 채점이 된다</li>
+<li>설계 후보를 생성한 모델의 점수로 그 후보를 다시 줄 세웠는가. 자기 채점이 된다</li>
 <li>접힘 자유에너지 변화와 변성 온도를 같은 양으로 취급했는가</li>
-<li>치환을 조합하면서 효과가 더해진다는 가정을 확인했는가</li>
-<li>건드린 자리가 FGFR 결합면이나 헤파린 결합면에 들어가는가</li>
+<li>조합 변이에서 효과가 더해진다는 가정을 확인했는가</li>
+<li>재설계가 FGFR·헤파린 결합면과 기능성 모티프의 입체 배치에 미치는 영향을 평가했는가</li>
+<li>열안정성 증가, FGFR 결합 친화도 유지, 헤파린 결합 친화도 변화 예측의 근거를 각각 제시하고, 세포 활성과 구분했는가</li>
 </ul>
 <h4><span class="tag int">비공개</span> 출제 전 확정</h4>
 <ul>
 <li>FGF2-STAB의 9개 치환 위치를 제공 데이터에 함께 싣습니다. 논문과 특허에 공개되어 있어 숨겨도 검색으로 나옵니다.</li>
 <li>FGF2를 엔지틴에서 생산 가능한지 확인할 것. 외부 자료로는 확인할 수 없어 엔지틴에 직접 물어야 합니다. 본상 실험 검증을 붙일지 여부가 여기에 달려 있습니다.</li>
-<li>세 지표의 측정 방법 — 시차주사형광법 변성 온도, FGFR 결합 SPR, BaF3/FGFR 세포 증식</li>
+<li>세 주안점의 평가 방법과 기준 — 시차주사형광법 변성 온도, FGFR 결합 친화도 유지(SPR 등), 헤파린 결합 친화도 변화 예측</li>
+<li>별도 기능 검증 — BaF3/FGFR 세포 증식</li>
 <li>thermompnn과 temstapro를 둘 다 돌려 상위 변이가 갈리는지 확인</li>
 </ul>
 </div>
