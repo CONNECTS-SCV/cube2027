@@ -1,0 +1,88 @@
+task: problem-03-design-scope
+recorded_at: '2026-12-02T13:41:09+09:00'
+scope: '03.html: three design objectives, broader design methods, and PDB 1BFC'
+protocol_status: unavailable_at_user_specified_path
+collection: manually_curated
+updated_at: '2026-12-02T14:09:56+09:00'
+sources:
+  - id: user-opening-paragraph
+    location: current_conversation
+    version: 'Approved concise wording about 37-degree incubator culture'
+    consulted_at: '2026-12-02T14:09:56+09:00'
+    tool: conversation
+    data_kind: user_approved_text
+    evidence_type: direct_observation
+    supports:
+      - 'Replace opening paragraph with the proposed concise wording; commit and push the session changes.'
+  - id: user-background-revision
+    location: current_conversation
+    version: 'Four replacement background paragraphs and revised affinity objectives'
+    consulted_at: '2026-12-02T14:03:43+09:00'
+    tool: conversation
+    data_kind: user_supplied_text_and_requirement
+    evidence_type: direct_observation
+    supports:
+      - 'Replace background with four paragraphs; order objectives as thermostability increase, FGFR affinity maintenance, heparin affinity change prediction.'
+      - 'Supersedes the earlier requirement to maintain heparin affinity.'
+  - id: user-simplification
+    location: current_conversation
+    version: 'Four task steps and explicit clarification to swap sections, not generation and selection steps'
+    consulted_at: '2026-12-02T13:49:25+09:00'
+    tool: conversation_and_attached_image
+    data_kind: user_requirement
+    evidence_type: direct_observation
+    supports:
+      - 'Put core objectives in section 2 and four task steps in section 3.'
+      - 'Remove the detailed analysis paragraph and list shown in the image.'
+  - id: user-agreement
+    location: current_conversation
+    version: 'user-approved proposal before implementation'
+    consulted_at: '2026-12-02T13:41:09+09:00'
+    tool: conversation
+    data_kind: user_requirement
+    evidence_type: direct_observation
+    supports:
+      - 'Prioritize thermostability increase and maintenance of heparin and FGFR affinity.'
+      - 'Allow sequence and backbone redesign, including motif scaffolding.'
+      - 'Retain STAB comparison and separate cellular activity validation.'
+  - id: existing-page
+    location: 03.html
+    version: f24f94c247f581ecb8177e8d8bc63677bc715e4d
+    consulted_at: '2026-12-02T13:41:09+09:00'
+    tool: exec_command
+    data_kind: repository_html
+    evidence_type: direct_observation
+    supports:
+      - 'Reuse existing page structure, viewer, tools, and comparison groups.'
+  - id: pdb-1bfc
+    location: https://www.rcsb.org/structure/1BFC
+    version: 'PDB entry 2.2'
+    consulted_at: '2026-12-02'
+    tool: web.run
+    data_kind: primary_database_entry
+    evidence_type: direct_observation
+    observation_context: 'Opened earlier in this conversation; exact retrieval time not retained.'
+    supports:
+      - 'FGF2 monomer with heparin hexasaccharide; X-ray resolution 2.20 angstrom.'
+      - 'Add as reference for heparin contacts without FGFR, not as an FGF2 dimer.'
+decisions:
+  - evidence_type: inference
+    based_on: [user-background-revision]
+    decision: 'Match candidate selection and internal criteria to revised objectives; normalize FGF2-STAB spelling and describe trade-off as possible, not inevitable.'
+    verification_scope: 'Text consistency only; no new literature verification or scientific validation of supplied background.'
+  - evidence_type: inference
+    based_on: [user-simplification, user-agreement]
+    decision: 'Interpret low-affinity wording as low risk of affinity loss to preserve the agreed maintenance objectives; disclosed in conversation, not explicitly confirmed.'
+  - evidence_type: direct_observation
+    based_on: [user-simplification]
+    decision: 'Replace public task instructions with four numbered steps and remove the detailed analysis checklist; retain datasets, viewer, and internal notes.'
+  - evidence_type: inference
+    based_on: [user-agreement, existing-page]
+    decision: 'Broaden mutation-only wording consistently without adding dependencies or changing the viewer.'
+verification:
+  - 'git diff --check'
+  - 'Python HTMLParser: nesting, requested content, and unchanged viewer script'
+  - 'PyYAML safe_load: record parses and required source fields are present'
+limitations:
+  - 'User-specified provenance protocol file was not found; conformance to that protocol is unverified.'
+  - 'No browser rendering or biosimulation run performed.'
